@@ -18,7 +18,7 @@ export const PROJECTS = [
     summary: 'A churn model taken from experiments to a tracked, tested, containerised API with drift monitoring and a retraining trigger.',
     about: 'A production-style machine learning system that predicts which subscription customers will cancel, and everything around the model: reproducible training, experiment tracking, a validated API, CI/CD, and monitoring that shows when the model needs retraining.',
     kpis: [
-      { value: '0.826', label: 'test ROC-AUC' },
+      { value: '0.83', label: 'test ROC-AUC' },
       { value: '0.69', label: 'AUC if never retrained' },
       { value: '0.80+', label: 'AUC with retrain policy' },
     ],
@@ -30,7 +30,10 @@ export const PROJECTS = [
       'A monitoring dashboard shows metrics, drift scores per feature, prediction distributions and the policy decision, with a week slider to replay the drift.',
     ],
     stack: ['Python', 'scikit-learn', 'XGBoost', 'MLflow', 'FastAPI', 'Docker', 'GitHub Actions', 'Evidently'],
-    links: [{ label: 'Code and write-up', href: 'https://github.com/Dinesh-0707/Mlops', primary: true }],
+    links: [
+      { label: 'Live dashboard', href: 'https://churn-mlops-znk6.onrender.com/', primary: true },
+      { label: 'Code', href: 'https://github.com/Dinesh-0707/Mlops' },
+    ],
     image: {
       src: 'assets/img/mlops-drift.png', width: 1170, height: 910,
       alt: 'Two charts over 12 weeks. Top: ROC-AUC of a model that is never retrained falls from about 0.85 to 0.69, while a model retrained by the policy stays around 0.80 to 0.83. Bottom: share of drifted features rises from 0 to 67 percent.',
