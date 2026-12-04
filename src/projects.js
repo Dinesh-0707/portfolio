@@ -13,6 +13,31 @@
 
 export const PROJECTS = [
   {
+    id: 'mlops-churn',
+    title: 'End-to-End MLOps Churn Platform',
+    summary: 'A churn model taken from experiments to a tracked, tested, containerised API with drift monitoring and a retraining trigger.',
+    about: 'A production-style machine learning system that predicts which subscription customers will cancel, and everything around the model: reproducible training, experiment tracking, a validated API, CI/CD, and monitoring that shows when the model needs retraining.',
+    kpis: [
+      { value: '0.826', label: 'test ROC-AUC' },
+      { value: '0.69', label: 'AUC if never retrained' },
+      { value: '0.80+', label: 'AUC with retrain policy' },
+    ],
+    points: [
+      'Seeded training pipeline compares Logistic Regression, Random Forest and XGBoost with cross-validation, tracks every run in MLflow, and exports a versioned model bundle with a data hash.',
+      'Incoming data is validated before scoring (schema, ranges, categories), and the FastAPI service rejects bad requests with clear errors. It runs in a slim, non-root Docker image, with the model trained inside the build.',
+      'GitHub Actions runs lint, 25 automated tests, a training smoke test and the Docker build on every change.',
+      'Simulated 12 weeks of drift. Drift on its own only raises a warning; retraining fires when ROC-AUC falls 0.05 below baseline, or drift is combined with early degradation. It triggered at week 6, when the never-retrained model was already 0.035 AUC down and later fell to 0.69, while the retrained model stayed above 0.80.',
+      'A monitoring dashboard shows metrics, drift scores per feature, prediction distributions and the policy decision, with a week slider to replay the drift.',
+    ],
+    stack: ['Python', 'scikit-learn', 'XGBoost', 'MLflow', 'FastAPI', 'Docker', 'GitHub Actions', 'Evidently'],
+    links: [{ label: 'Code and write-up', href: 'https://github.com/Dinesh-0707/Mlops', primary: true }],
+    image: {
+      src: 'assets/img/mlops-drift.png', width: 1170, height: 910,
+      alt: 'Two charts over 12 weeks. Top: ROC-AUC of a model that is never retrained falls from about 0.85 to 0.69, while a model retrained by the policy stays around 0.80 to 0.83. Bottom: share of drifted features rises from 0 to 67 percent.',
+      caption: 'Drift simulation: the never-retrained model degrades while the policy-managed model recovers.',
+    },
+  },
+  {
     id: 'energy',
     title: 'UK Energy Price & Carbon Tracker',
     summary: 'When is electricity cheapest and cleanest? A year of half-hourly London price and carbon data, answered in SQL.',

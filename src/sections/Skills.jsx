@@ -6,6 +6,7 @@ const SKILLS = [
   'ETL and ELT pipelines', 'REST API ingestion', 'Data modelling', 'Data warehousing', 'Medallion architecture',
   'Apache Airflow', 'dbt', 'Delta Lake', 'DuckDB', 'Docker',
   'Data quality and testing', 'Git and GitHub', 'GitHub Actions',
+  'scikit-learn', 'XGBoost', 'MLflow', 'FastAPI', 'Model monitoring and drift',
   'Streamlit', 'Power BI', 'matplotlib',
 ];
 
