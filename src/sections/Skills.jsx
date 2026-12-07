@@ -4,7 +4,8 @@ import { Reveal } from '../motion.jsx';
 const SKILLS = [
   'Python', 'SQL', 'PostgreSQL', 'SQLite', 'pandas',
   'ETL and ELT pipelines', 'REST API ingestion', 'Data modelling', 'Data warehousing', 'Medallion architecture',
-  'Apache Airflow', 'dbt', 'Delta Lake', 'DuckDB', 'Docker',
+  'Apache Airflow', 'dbt', 'PySpark', 'Databricks', 'Delta Lake', 'DuckDB', 'Docker',
+  'AWS (S3, IAM)', 'Terraform', 'Data lineage (OpenLineage)',
   'Data quality and testing', 'Git and GitHub', 'GitHub Actions',
   'scikit-learn', 'XGBoost', 'MLflow', 'FastAPI', 'Model monitoring and drift',
   'Streamlit', 'Power BI', 'matplotlib',

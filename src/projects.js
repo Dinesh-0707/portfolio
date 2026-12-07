@@ -13,6 +13,37 @@
 
 export const PROJECTS = [
   {
+    id: 'nyc-mobility-lakehouse',
+    title: 'NYC Mobility Lakehouse: Cloud Data Platform',
+    summary: 'New York subway, taxi and weather data through a PySpark, Delta Lake, dbt and Airflow lakehouse, tested end to end on real data.',
+    about: 'How do New Yorkers split between the subway and taxis, and how much does the weather change that? A production-style lakehouse that ingests three public sources, processes them incrementally through Bronze, Silver and Gold layers, and serves the result to a live dashboard and a Power BI report. The whole pipeline runs in CI on a real month of data, January 2024: 2.2M subway rows and 2.96M taxi trips.',
+    kpis: [
+      { value: '5.1M', label: 'rows a month, end to end' },
+      { value: '36,402', label: 'bad rows quarantined' },
+      { value: '−4.9%', label: 'subway use in wet hours' },
+    ],
+    points: [
+      'Ingests the MTA ridership API (paginated, with watermarks), the Open-Meteo weather API and monthly NYC TLC Parquet files streamed into S3. Landing paths come from the time window, so a retried run overwrites its own files instead of duplicating them.',
+      'PySpark builds Bronze and Silver on Delta Lake incrementally: each run processes only new files, then MERGEs on natural keys, so re-running is harmless. Quality rules send bad rows to a quarantine table and fail the batch if more than 10% break.',
+      'Real data exposed two problems I fixed. TLC changed its Parquet column types in 2024, which a single fixed schema could not read, so Bronze now conforms each file to one schema. And a Docker test showed that Airflow run IDs, which contain colons, broke Spark file paths.',
+      'dbt models the Gold layer as a star schema (4 dimensions, 6 fact tables) with incremental merges, a 3-day window for late data and 40+ tests, including a reconciliation of Gold against Silver.',
+      'Airflow orchestrates the run with retries and skips the Spark steps when no new data arrived. Terraform defines S3, IAM, Unity Catalog, a serverless SQL warehouse and budget alerts. OpenLineage records lineage, and a cost monitor tracks AWS and Databricks spend.',
+      'GitHub Actions checks every change: unit and Spark tests, dbt, Terraform, the Power BI files, an end-to-end run on real data (Gold reconciles with Silver, re-runs change nothing, incremental loads work, replayed files create no duplicates) and a Docker test of the local Airflow setup.',
+      'Finding: compared with a dry hour at the same time of day, wet hours had 4.9% fewer subway entries and 1.5% more taxi trips. The Power BI semantic model and report are stored as code and checked in CI.',
+    ],
+    stack: ['Python', 'PySpark', 'Delta Lake', 'Databricks', 'dbt', 'Apache Airflow', 'AWS S3', 'Terraform', 'Docker', 'GitHub Actions', 'Power BI', 'OpenLineage'],
+    links: [
+      { label: 'Live dashboard', href: 'nyc-mobility/', primary: true },
+      { label: 'dbt docs and lineage', href: 'nyc-mobility/dbt-docs/' },
+      { label: 'Code', href: 'https://github.com/Dinesh-0707/Cloud-Data-Engineering-platform' },
+    ],
+    image: {
+      src: 'assets/img/nyc-mobility-dashboard.png', width: 1280, height: 1010,
+      alt: 'Dashboard for January 2024: 92.9M subway entries, 2.93M taxi trips, 96.1% subway share, $27.42 average taxi fare and 50.2% of subway entries paid with OMNY. Daily subway entries dip every weekend while daily taxi trips stay near 100k. Wet hours had 1.5% more taxi trips and 4.9% fewer subway entries.',
+      caption: 'The live dashboard, built from the pipeline\'s Gold layer (January 2024).',
+    },
+  },
+  {
     id: 'mlops-churn',
     title: 'End-to-End MLOps Churn Platform',
     summary: 'A churn model taken from experiments to a tracked, tested, containerised API with drift monitoring and a retraining trigger.',
