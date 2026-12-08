@@ -13,6 +13,37 @@
 
 export const PROJECTS = [
   {
+    id: 'lending-decision-lab',
+    title: 'Lending Decision Lab: Explainable Credit Risk',
+    summary: 'Who is likely to struggle to repay, what happens if the approval threshold moves, and who gets wrongly declined? SQL features, calibrated models, a fairness audit and a live React demo.',
+    about: 'A lender wants to estimate default risk, weigh margin against credit loss, and know whether the model treats groups unevenly. This research prototype uses the Kaggle Home Credit Default Risk data (about 307,000 labelled applications and their credit histories). It is not a lending system, and my recommendation is not to use the model for real decisions.',
+    kpis: [
+      { value: '0.78', label: 'test ROC-AUC' },
+      { value: '0.77', label: 'logistic regression baseline' },
+      { value: '16.6% vs 2.5%', label: 'repayers declined, under 30 vs 60+' },
+    ],
+    points: [
+      'Builds one row per application with DuckDB SQL across the credit history tables, using only records dated before the application. Tests add future records and check that no feature changes.',
+      'Compares baselines with LightGBM. The gain over logistic regression is small (ROC-AUC 0.781 against 0.769), and removing the three unexplained external scores drops it to 0.756.',
+      'Checks that the probabilities are usable: mean predicted risk of 8.0% against 8.1% observed.',
+      'Simulates lending policy. With assumed loss and margin figures, declining above 18% risk gives 9.6% more backtest profit than approving all, but the best threshold ranges from 6.5% to 40% as the assumptions change.',
+      'Audits fairness: age and gender are not inputs, yet the other inputs still reveal them. Of four fixes tried, reweighing roughly halved the age gap; it still needs confirming on fresh data.',
+      'Ships a React demo on GitHub Pages with an application form scored in the browser by a smaller model (ROC-AUC 0.746), plus a FastAPI service, a Streamlit dashboard and a model card.',
+      'States the limits: the data has no application dates, so there is no out-of-time test, and only granted loans have outcomes.',
+    ],
+    stack: ['Python', 'SQL', 'DuckDB', 'scikit-learn', 'LightGBM', 'SHAP', 'FastAPI', 'Streamlit', 'React', 'GitHub Actions'],
+    links: [
+      { label: 'Live demo', href: 'https://dinesh-0707.github.io/credit-risk-platform/', primary: true },
+      { label: 'Code', href: 'https://github.com/Dinesh-0707/credit-risk-platform' },
+      { label: 'Technical report', href: 'https://github.com/Dinesh-0707/credit-risk-platform/blob/main/docs/technical_report.md' },
+    ],
+    image: {
+      src: 'assets/img/lending-decision-lab.png', width: 1280, height: 1010,
+      alt: 'Lending Decision Lab: a loan application form beside a gauge showing the estimated probability of default and a simulated approve, review or decline decision.',
+      caption: 'The live demo: a research prototype, not a lending system.',
+    },
+  },
+  {
     id: 'product-growth-intelligence',
     title: 'Product Growth Intelligence: Retention and Decision Engine',
     summary: 'Which behaviours lead to long-term customer value? A dbt warehouse, validated models, a causal analysis and a React revenue retention dashboard.',
