@@ -13,6 +13,35 @@
 
 export const PROJECTS = [
   {
+    id: 'product-growth-intelligence',
+    title: 'Product Growth Intelligence: Retention and Decision Engine',
+    summary: 'Which behaviours lead to long-term customer value? A dbt warehouse, validated models, a causal analysis and a React revenue retention dashboard.',
+    about: 'A subscription software company is winning users but does not know what keeps them, or where to spend next. This project goes from raw events to a decision: which channels are worth it, which accounts are at risk, and whether an intervention pays for itself. The subscription data is synthetic, generated with known cause and effect so the methods can be checked against the truth; a separate analysis uses Google\'s public GA4 e-commerce sample.',
+    kpis: [
+      { value: '0.80', label: 'activation ROC-AUC' },
+      { value: '+3.3 pts', label: 'retention in the simulated experiment' },
+      { value: '7 of 589', label: 'signups worth the assisted setup' },
+    ],
+    points: [
+      'Loads the data into PostgreSQL and models it with dbt, with data quality tests on the staging and mart layers.',
+      'Compares each model with a simple baseline on later, unseen data. CatBoost beat logistic regression for activation (ROC-AUC 0.80 against 0.76) but not for churn (0.73 for both), and the report says so.',
+      'Shows why correlation is not causation: report usage looks as if it protects against cancellation, even after statistical adjustment, but its true effect in the simulator is zero.',
+      'Turns an uplift model into money: the assisted setup raises retention on average, yet covers its cost for only 7 of 589 recent signups, so the recommendation is to test a cheaper self-serve version.',
+      'Serves predictions through a FastAPI service and shows the results in a React dashboard on GitHub Pages, with net revenue retention, account health and a decision simulator.',
+      'Analyses 4.3M events from the GA4 sample separately, where channel revenue differences turned out too uncertain to pick a winner.',
+    ],
+    stack: ['Python', 'SQL', 'PostgreSQL', 'dbt', 'CatBoost', 'FastAPI', 'React', 'Docker'],
+    links: [
+      { label: 'Live dashboard', href: 'https://dinesh-0707.github.io/product-growth-intelligence/', primary: true },
+      { label: 'Code', href: 'https://github.com/Dinesh-0707/product-growth-intelligence' },
+    ],
+    image: {
+      src: 'assets/img/growth-dashboard.png', width: 1280, height: 1010,
+      alt: 'Revenue retention dashboard: net revenue retention 100.2%, churn rate 3.8%, $151K expansion revenue and $135K churned revenue in the latest month, with twelve-month trends, expansion by type and company size, and a revenue breakdown.',
+      caption: 'The live dashboard (synthetic data).',
+    },
+  },
+  {
     id: 'nyc-mobility-lakehouse',
     title: 'NYC Mobility Lakehouse: Cloud Data Platform',
     summary: 'New York subway, taxi and weather data through a PySpark, Delta Lake, dbt and Airflow lakehouse, tested end to end on real data.',
