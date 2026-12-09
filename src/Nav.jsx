@@ -3,6 +3,7 @@ import { useEffect, useState } from 'react';
 const LINKS = [
   { id: 'education', label: 'Education', hideSmall: true },
   { id: 'projects', label: 'Projects' },
+  { id: 'strategy', label: 'Strategy', hideSmall: true },
   { id: 'skills', label: 'Skills' },
 ];
 

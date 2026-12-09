@@ -10,11 +10,12 @@ export default function ProjectPage({ project }) {
       </main>
     );
   }
-  const { title, about, kpis, points, stack, links, image } = project;
+  const { title, about, kpis, points, stack, links, image, eyebrow, stackLabel } = project;
+  const isStrategy = Boolean(eyebrow);
   return (
     <main className="page" id="top">
-      <a className="back" href="#projects">&larr; All projects</a>
-      <Reveal as="p" className="eyebrow">Project</Reveal>
+      <a className="back" href={isStrategy ? '#strategy' : '#projects'}>&larr; {isStrategy ? 'Strategy & Consulting' : 'All projects'}</a>
+      <Reveal as="p" className="eyebrow">{eyebrow || 'Project'}</Reveal>
       <Reveal as="h1" className="page-title">{title}</Reveal>
       <Reveal as="p" className="lead" delay={0.05}>{about}</Reveal>
 
@@ -48,7 +49,7 @@ export default function ProjectPage({ project }) {
 
       {stack?.length > 0 && (
         <Reveal as="div" className="page-block">
-          <h2 className="eyebrow">Built with</h2>
+          <h2 className="eyebrow">{stackLabel || 'Built with'}</h2>
           <ul className="tags">{stack.map((t) => <li key={t}>{t}</li>)}</ul>
         </Reveal>
       )}

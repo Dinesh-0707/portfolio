@@ -13,38 +13,6 @@
 
 export const PROJECTS = [
   {
-    id: 'microsoft-ai-strategy',
-    title: 'Microsoft: AI and Business Transformation Strategy',
-    summary: 'An evidence-based strategy report and executive deck on how Microsoft can turn its AI spending into lasting advantage, benchmarked against AWS and Google Cloud.',
-    about: 'How can Microsoft get the most long-term value from AI while keeping its competitive advantage, customer trust and responsible governance? An outside-in consulting analysis built from 63 public sources: company filings, regulator decisions and independent evaluations. Every figure traces to an evidence workbook, and every claim is labelled as company fact, independent evidence, my analysis, my recommendation or an illustrative scenario. It is an independent portfolio analysis, not commissioned by Microsoft.',
-    kpis: [
-      { value: '≈6.7%', label: 'of 450m+ M365 seats with paid Copilot' },
-      { value: '2.7%', label: 'time saved in the randomised UK trial' },
-      { value: '90%', label: 'of random weightings rank the chosen option first' },
-    ],
-    points: [
-      'Built an evidence workbook of 128 facts from 63 sources, each with its source, date, exact claim and verification status. Ratios are live Excel formulas, and a Python check recomputes every one and every number quoted in the report (420 automated checks).',
-      'Gave each framework one job: PESTLE for regulatory and macro shifts (EU DMA, CMA, AI Act, energy), Five Forces for industry profitability, VRIO for which assets are truly hard to copy, and SWOT only as a synthesis.',
-      'Benchmarked Microsoft against AWS and Google Cloud on five dimensions, keeping verified facts separate from my assessment. Microsoft leads only on enterprise distribution, the same bundle regulators are now targeting.',
-      'Compared four UK government evaluations of Microsoft 365 Copilot: measured time savings fall from 5.9% to 2.7% of the working week as the method gets more rigorous, and none could show value for money.',
-      'Scored five strategic options against seven weighted criteria, three taken directly from the evidence. Tested the ranking with five weight sets, 10,000 random weightings and score stress tests.',
-      'Recommended an open, measured work platform: value measurement built into the product, third-party models and agents on equal terms, and pricing moved from bundles to consumption and outcomes. Includes a 5-year roadmap, 14 KPIs and a risk register. Targets and revenue figures are illustrative scenarios, not forecasts.',
-    ],
-    stack: ['Strategy analysis', 'PESTLE', "Porter's Five Forces", 'VRIO', 'Competitive benchmarking', 'Python', 'Excel (openpyxl)', 'matplotlib', 'PowerPoint'],
-    links: [
-      { label: 'Read the report', href: 'microsoft-ai-strategy/', primary: true },
-      { label: 'Report (PDF)', href: 'microsoft-ai-strategy/Microsoft_AI_Strategy_Report.pdf' },
-      { label: 'Executive deck (PDF)', href: 'microsoft-ai-strategy/Microsoft_AI_Strategy_Executive_Deck.pdf' },
-      { label: 'Evidence workbook (Excel)', href: 'microsoft-ai-strategy/Microsoft_AI_Strategy_Evidence.xlsx' },
-      { label: 'Code', href: 'https://github.com/Dinesh-0707/microsoft-ai-strategy' },
-    ],
-    image: {
-      src: 'assets/img/msft-ai-options.png', width: 1280, height: 720,
-      alt: 'Slide titled "Of five options, an open, measured work platform ranks first under every weighting tested". A table scores five options on seven criteria. Open, measured work platform scores 3.95 and ranks first in 90% of random weightings; vertical outcome solutions 3.30; model and silicon self-sufficiency 2.45; infrastructure scale-first 2.40; bundle-led status quo 2.35.',
-      caption: 'Options evaluation slide from the executive deck.',
-    },
-  },
-  {
     id: 'retail-demand-inventory',
     title: 'Retail Demand and Inventory Optimisation Engine',
     summary: 'How much stock should a retailer hold, and what does a forecasting error cost? Quantile forecasts feed an inventory simulator that turns forecast quality into stockouts and money.',
@@ -210,5 +178,46 @@ export const PROJECTS = [
       { label: 'Live demo', href: 'https://stock-nl-sql-demo-dwy26ueqy4gb3ybcbdohuk.streamlit.app/', primary: true },
       { label: 'Code', href: 'https://github.com/Dinesh-0707/stock-data-pipeline' },
     ],
+  },
+];
+
+// Strategy and consulting case studies: shown in their own section (#strategy), kept apart
+// from the technical projects above. Same fields as PROJECTS, plus:
+//   eyebrow   label above the title on the case-study page
+//   stackLabel heading for the tools list
+export const STRATEGY = [
+  {
+    id: 'microsoft-ai-strategy',
+    eyebrow: 'Strategy case study',
+    stackLabel: 'Methods and tools',
+    title: 'Microsoft: AI and Business Transformation Strategy',
+    summary: 'An evidence-based strategy report and executive deck on how Microsoft can turn its AI spending into lasting advantage, benchmarked against AWS and Google Cloud.',
+    about: 'How can Microsoft get the most long-term value from AI while keeping its competitive advantage, customer trust and responsible governance? An outside-in consulting analysis built from 63 public sources: company filings, regulator decisions and independent evaluations. Every figure traces to an evidence workbook, and every claim is labelled as company fact, independent evidence, my analysis, my recommendation or an illustrative scenario. It is an independent portfolio analysis, not commissioned by Microsoft.',
+    kpis: [
+      { value: '≈6.7%', label: 'of 450m+ M365 seats with paid Copilot' },
+      { value: '2.7%', label: 'time saved in the randomised UK trial' },
+      { value: '90%', label: 'of random weightings rank the chosen option first' },
+    ],
+    points: [
+      'Built an evidence workbook of 128 facts from 63 sources, each with its source, date, exact claim and verification status. Ratios are live Excel formulas, and a Python check recomputes every one and every number quoted in the report (420 automated checks).',
+      'Gave each framework one job: PESTLE for regulatory and macro shifts (EU DMA, CMA, AI Act, energy), Five Forces for industry profitability, VRIO for which assets are truly hard to copy, and SWOT only as a synthesis.',
+      'Benchmarked Microsoft against AWS and Google Cloud on five dimensions, keeping verified facts separate from my assessment. Microsoft leads only on enterprise distribution, the same bundle regulators are now targeting.',
+      'Compared four UK government evaluations of Microsoft 365 Copilot: measured time savings fall from 5.9% to 2.7% of the working week as the method gets more rigorous, and none could show value for money.',
+      'Scored five strategic options against seven weighted criteria, three taken directly from the evidence. Tested the ranking with five weight sets, 10,000 random weightings and score stress tests.',
+      'Recommended an open, measured work platform: value measurement built into the product, third-party models and agents on equal terms, and pricing moved from bundles to consumption and outcomes. Includes a 5-year roadmap, 14 KPIs and a risk register. Targets and revenue figures are illustrative scenarios, not forecasts.',
+    ],
+    stack: ['Strategy analysis', 'PESTLE', "Porter's Five Forces", 'VRIO', 'Competitive benchmarking', 'Python', 'Excel (openpyxl)', 'matplotlib', 'PowerPoint'],
+    links: [
+      { label: 'Read the report', href: 'microsoft-ai-strategy/', primary: true },
+      { label: 'Report (PDF)', href: 'microsoft-ai-strategy/Microsoft_AI_Strategy_Report.pdf' },
+      { label: 'Executive deck (PDF)', href: 'microsoft-ai-strategy/Microsoft_AI_Strategy_Executive_Deck.pdf' },
+      { label: 'Evidence workbook (Excel)', href: 'microsoft-ai-strategy/Microsoft_AI_Strategy_Evidence.xlsx' },
+      { label: 'Code', href: 'https://github.com/Dinesh-0707/microsoft-ai-strategy' },
+    ],
+    image: {
+      src: 'assets/img/msft-ai-options.png', width: 1280, height: 720,
+      alt: 'Slide titled "Of five options, an open, measured work platform ranks first under every weighting tested". A table scores five options on seven criteria. Open, measured work platform scores 3.95 and ranks first in 90% of random weightings; vertical outcome solutions 3.30; model and silicon self-sufficiency 2.45; infrastructure scale-first 2.40; bundle-led status quo 2.35.',
+      caption: 'Options evaluation slide from the executive deck.',
+    },
   },
 ];

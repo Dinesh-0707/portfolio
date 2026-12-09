@@ -4,12 +4,15 @@ import Nav from './Nav.jsx';
 import Hero from './sections/Hero.jsx';
 import Education from './sections/Education.jsx';
 import Projects from './sections/Projects.jsx';
+import Strategy from './sections/Strategy.jsx';
 import OtherWork from './sections/OtherWork.jsx';
 import Skills from './sections/Skills.jsx';
 import Certifications from './sections/Certifications.jsx';
 import Contact from './sections/Contact.jsx';
 import ProjectPage from './ProjectPage.jsx';
-import { PROJECTS } from './projects.js';
+import { PROJECTS, STRATEGY } from './projects.js';
+
+const ALL = [...PROJECTS, ...STRATEGY];
 
 // Routing is hash based (#/project/<id>), so section links like #education keep working
 // and the site needs no server rules on GitHub Pages.
@@ -35,7 +38,7 @@ export default function App() {
   useLayoutEffect(() => {
     const from = previous.current;
     previous.current = projectId;
-    const project = PROJECTS.find((p) => p.id === projectId);
+    const project = ALL.find((p) => p.id === projectId);
     document.title = projectId ? `${project ? project.title : 'Project'} · Dinesh Navaneethan` : HOME_TITLE;
     if (from === projectId) return;
     if (projectId !== null) { scrollTo({ top: 0, behavior: 'instant' }); return; }
@@ -52,12 +55,13 @@ export default function App() {
       <motion.div className="progress" aria-hidden="true" style={{ scaleX: progress }} />
       <Nav />
       {projectId !== null ? (
-        <ProjectPage project={PROJECTS.find((p) => p.id === projectId)} />
+        <ProjectPage project={ALL.find((p) => p.id === projectId)} />
       ) : (
         <main id="top">
           <Hero />
           <Education />
           <Projects />
+          <Strategy />
           <OtherWork />
           <Skills />
           <Certifications />
