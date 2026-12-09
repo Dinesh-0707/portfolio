@@ -13,6 +13,37 @@
 
 export const PROJECTS = [
   {
+    id: 'retail-demand-inventory',
+    title: 'Retail Demand and Inventory Optimisation Engine',
+    summary: 'How much stock should a retailer hold, and what does a forecasting error cost? Quantile forecasts feed an inventory simulator that turns forecast quality into stockouts and money.',
+    about: 'A retailer with thousands of products must decide how much to hold and when to reorder. This project forecasts demand for every product and store with its uncertainty, turns that into replenishment rules for different service-level targets, and replays the rules in a simulator to compare excess stock against lost sales. It is built on the M5 (Walmart) data format, but the numbers come from a synthetic generator because the real M5 files cannot be redistributed. They show the method, not real-retailer performance.',
+    kpis: [
+      { value: '0.62', label: 'WAPE, LightGBM (0.86 seasonal naive)' },
+      { value: '−16%', label: 'simulated cost vs seasonal naive' },
+      { value: '+64%', label: 'cost if demand is 20% above forecast' },
+    ],
+    points: [
+      'Builds features in DuckDB SQL for 400 product-store series, using only sales at least 28 days old, so a forecast window never sees its own results. Tests check this.',
+      'Compares seasonal naive, a four-week seasonal average, ETS and LightGBM with quantile models over three rolling forecast windows, refitting each time. Scored with WAPE, RMSSE, pinball loss and interval coverage.',
+      'Replays 84 out-of-sample days in an inventory simulator with weekly reordering, safety stock from each model\'s own uncertainty, lost sales, and holding, shortage and order costs.',
+      'Finding: lowest error does not mean cheapest decisions. ETS beats the seasonal baselines on error yet is the most expensive to run at a 95% service target. At equal fill rate, the models\' costs are within about 7% of each other; much of LightGBM\'s saving comes from a better-calibrated safety-stock buffer.',
+      'Stress-tests lead time and demand: an unforecast 20% demand jump raises cost by 64%, far more than variable lead times (15%). Hierarchical reconciliation did not help here, and the report says so.',
+      'Ships a React dashboard on GitHub Pages whose simulator runs in the browser, checked against the Python one, plus a FastAPI service, 18 tests, CI and a model card.',
+      'States the limits: synthetic data, sales treated as demand, assumed cost figures, and no causal price claims.',
+    ],
+    stack: ['Python', 'SQL', 'DuckDB', 'LightGBM', 'statsmodels', 'FastAPI', 'React', 'GitHub Actions'],
+    links: [
+      { label: 'Live dashboard', href: 'https://dinesh-0707.github.io/retail-demand-inventory-optimisation/', primary: true },
+      { label: 'Code', href: 'https://github.com/Dinesh-0707/retail-demand-inventory-optimisation' },
+      { label: 'Business report', href: 'https://github.com/Dinesh-0707/retail-demand-inventory-optimisation/blob/main/docs/business_report.md' },
+    ],
+    image: {
+      src: 'assets/img/retail-demand-dashboard.jpg', width: 800, height: 631,
+      alt: 'Scenarios tab of the dashboard: total cost against service-level target for six forecasting models, cost against achieved fill rate, and a table splitting holding, lost-sales and order costs at a 95% target.',
+      caption: 'The live dashboard (synthetic data).',
+    },
+  },
+  {
     id: 'lending-decision-lab',
     title: 'Lending Decision Lab: Explainable Credit Risk',
     summary: 'Who is likely to struggle to repay, what happens if the approval threshold moves, and who gets wrongly declined? SQL features, calibrated models, a fairness audit and a live React demo.',
