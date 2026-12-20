@@ -220,4 +220,37 @@ export const STRATEGY = [
       caption: 'Options evaluation slide from the executive deck.',
     },
   },
+  {
+    id: 'orsted-energy-transition',
+    eyebrow: 'Strategy case study',
+    stackLabel: 'Methods and tools',
+    title: 'Ørsted: Energy Transition and Corporate Strategy',
+    summary: 'A strategy report, executive deck and investment model on where Ørsted should put its money once its current offshore wind projects finish.',
+    about: 'Ørsted has repaired its finances, but its building programme ends around 2027/28 and new auction wins take years to earn. Where, how and at what return should it invest next? An independent consulting analysis from public sources, benchmarked against RWE, SSE and Iberdrola. Every claim is labelled as company fact, independent evidence, my analysis, my recommendation or an illustrative scenario. It was not commissioned by Ørsted, and it is not investment advice.',
+    kpis: [
+      { value: '6.5%', label: 'illustrative return on a generic new UK wind farm, below the official 7.3% minimum' },
+      { value: '2.7 GW', label: 'Ørsted could fund alone in 2028–30; double with a half-share partner (illustrative)' },
+      { value: '5', label: 'tests every new project should pass' },
+    ],
+    points: [
+      'Found that the balance sheet is no longer the problem. The harder question is growth and returns after 2027, when auctions alone cannot fill the gap.',
+      'Built an investment model in Excel with live formulas: project returns under 14 cases, funding capacity and growth scenarios. Automated checks recompute every result.',
+      'Benchmarked Ørsted against RWE, SSE and Iberdrola. Ørsted leads on building skill but trails on funding and spread of earnings.',
+      'Scored five strategic options under six weight sets and 10,000 random weightings. My starting favourite, selective building, came second.',
+      'Recommended running the existing fleet better first and building selectively second, with five tests for new projects, a five-year roadmap, KPIs and a risk register.',
+    ],
+    stack: ['Corporate strategy', 'PESTLE', "Porter's Five Forces", 'Investment modelling', 'Scenario analysis', 'Competitive benchmarking', 'Python', 'Excel (openpyxl)', 'PowerPoint'],
+    links: [
+      { label: 'Read the report', href: 'orsted-energy-transition/', primary: true },
+      { label: 'Report (PDF)', href: 'orsted-energy-transition/Orsted_Strategy_Report.pdf' },
+      { label: 'Executive deck (PDF)', href: 'orsted-energy-transition/Orsted_Strategy_Executive_Deck.pdf' },
+      { label: 'Evidence workbook (Excel)', href: 'orsted-energy-transition/Orsted_Strategy_Evidence.xlsx' },
+      { label: 'Code', href: 'https://github.com/Dinesh-0707/orsted-energy-transition' },
+    ],
+    image: {
+      src: 'assets/img/orsted-options.png', width: 1280, height: 720,
+      alt: 'Table scoring five options on seven criteria. Operate and return scores 3.80 and ranks first in 68% of random weightings; selective build and partner 3.55; US onshore and storage 3.05; auction-led regrowth 2.60; integrated-utility diversification 2.35.',
+      caption: 'How the five strategic options scored.',
+    },
+  },
 ];
