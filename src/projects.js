@@ -13,6 +13,36 @@
 
 export const PROJECTS = [
   {
+    id: 'emotion-speaker-verification',
+    title: 'Research Paper: Emotional Mismatch Degrades Speaker Verification',
+    summary: 'Does voice AI still recognise you when you are angry or scared? A sole-author study of three speaker-recognition models on two emotional speech corpora, with implications for forensic voice comparison.',
+    about: 'Forensic voice comparison often matches a threatening or panicked phone call against a calm police interview. This study, which grew out of my MSc dissertation, measures how much emotion and emotional intensity hurt modern speaker-verification models, why it happens, and which fixes work. It uses RAVDESS and CREMA-D (115 actors, 8,882 recordings) and more than two million comparison trials per model. Both corpora are acted, studio-quality speech, so natural emotional speech still needs testing.',
+    kpis: [
+      { value: '4.9% → 8.8%', label: 'error rate when emotions differ (ECAPA-TDNN, RAVDESS)' },
+      { value: '24–55%', label: 'of the effect linked to pitch and vocal effort' },
+      { value: '92% → 49%', label: 'emotion model accuracy on unseen speakers' },
+    ],
+    points: [
+      'Evaluates three pretrained speaker-embedding models (ECAPA-TDNN, x-vector and WavLM) on two corpora. Emotional mismatch significantly raises the equal error rate for all six model–corpus pairs, and errors grow with emotional intensity.',
+      'Uses speaker-level bootstrap confidence intervals, so the statistics treat people, not recordings, as the unit of evidence.',
+      'Explains the failure: emotion mostly makes a speaker look less like themselves (false rejections), and a regression with speaker-clustered errors links much of the effect to differences in vocal energy and pitch.',
+      'Benchmarks score normalisation, WCCN, emotion attribute projection and likelihood-ratio calibration within and across corpora. Embedding compensation helps within a corpus but does not transfer.',
+      'Adds pitch and vocal-effort differences as label-free quality measures in calibration, which significantly lowers Cllr for every model in matched conditions and matches or beats calibration with true emotion labels.',
+      'Audits a widely used emotion model: 92% accuracy on its own training corpus but 49% on new speakers, plus a common Hugging Face loading path that silently randomises its classifier.',
+      'Discusses what this means for forensic casework, voice banking, telecom fraud and crisis helplines, and releases a fully reproducible 12-experiment pipeline.',
+    ],
+    stack: ['Python', 'PyTorch', 'SpeechBrain', 'Hugging Face Transformers', 'scikit-learn', 'statsmodels', 'librosa', 'LaTeX'],
+    links: [
+      { label: 'Read the paper (PDF)', href: 'research/Navaneethan_Emotional_Mismatch_Speaker_Verification.pdf', primary: true },
+      { label: 'Code and results', href: 'https://github.com/Dinesh-0707/emotion-speaker-verification' },
+    ],
+    image: {
+      src: 'assets/img/emotion-speaker-verification.png', width: 1280, height: 639,
+      alt: 'Two heatmaps of ECAPA-TDNN equal error rate for every pair of emotions on RAVDESS and CREMA-D. Errors are lowest on the diagonal, where both recordings share an emotion, and highest when calm speech is compared with angry or fearful speech.',
+      caption: 'Error rate for every pair of emotions (ECAPA-TDNN).',
+    },
+  },
+  {
     id: 'retail-demand-inventory',
     title: 'Retail Demand and Inventory Optimisation Engine',
     summary: 'How much stock should a retailer hold, and what does a forecasting error cost? Quantile forecasts feed an inventory simulator that turns forecast quality into stockouts and money.',
