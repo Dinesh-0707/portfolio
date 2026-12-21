@@ -253,4 +253,36 @@ export const STRATEGY = [
       caption: 'How the five strategic options scored.',
     },
   },
+  {
+    id: 'unilever-market-entry',
+    eyebrow: 'Strategy case study',
+    stackLabel: 'Methods and tools',
+    title: 'Unilever: International Market Entry and Growth Strategy',
+    summary: 'A strategy report, executive deck and scoring workbook on where Unilever should launch premium skin care, and how to enter.',
+    about: 'Which international market should Unilever prioritise for premium, science-led skin care, and how should it enter? An independent consulting analysis from public sources: nine markets screened on IMF data, three scored on competition, regulation, trade barriers and distribution, then eight entry options compared. The answer is Vietnam, entering asset-light, by a narrow margin that the report states openly. It was not commissioned by Unilever, and it is not investment advice.',
+    kpis: [
+      { value: '50.8', label: 'Vietnam combined score, against 49.3 for Brazil and 47.9 for Saudi Arabia' },
+      { value: '48.6%', label: 'of score perturbations still rank Vietnam first' },
+      { value: '≈24%', label: 'marketing spend at which a marketplace launch stops making money (illustrative)' },
+    ],
+    points: [
+      'Screened nine markets with a two-stage weighted matrix in Excel with live formulas. Brazil led on macro data alone; Vietnam moved ahead once competition, regulation, trade and distribution were scored.',
+      'Tested how far the result can be trusted: all 531,441 one-point changes to the qualitative scores. The lead is real but narrow, so the recommendation also rests on strategic fit.',
+      'Compared eight entry options against seven weighted criteria. The two asset-light routes tie; acquisition is kept as a gated second phase.',
+      'Built an illustrative unit-economics model showing that marketplace fees and marketing spend leave little margin, which shapes the pricing and channel plan.',
+      'Set out a three-phase roadmap with gates, KPIs and a risk register. Every figure is tagged as fact, third-party estimate, my calculation, assumption, judgement or unverified.',
+    ],
+    stack: ['Market-entry strategy', 'PESTLE', 'Weighted scoring', 'Sensitivity analysis', 'Unit economics', 'Competitive benchmarking', 'Python', 'Excel (openpyxl)', 'matplotlib', 'PowerPoint'],
+    links: [
+      { label: 'Read the report', href: 'unilever-market-entry/', primary: true },
+      { label: 'Report (PDF)', href: 'unilever-market-entry/Unilever_Market_Entry_Report.pdf' },
+      { label: 'Executive deck (PowerPoint)', href: 'unilever-market-entry/Unilever_Market_Entry_Executive_Deck.pptx' },
+      { label: 'Evidence workbook (Excel)', href: 'unilever-market-entry/Unilever_Market_Entry_Evidence.xlsx' },
+    ],
+    image: {
+      src: 'assets/img/unilever-entry.png', width: 1280, height: 720,
+      alt: 'Slide titled "Start asset-light; keep acquisition for phase 2", with a bar chart of eight entry options. Organic launch and cross-border platform launch tie first at 4.05; greenfield manufacturing is last at 1.95.',
+      caption: 'Entry-mode slide from the executive deck.',
+    },
+  },
 ];
