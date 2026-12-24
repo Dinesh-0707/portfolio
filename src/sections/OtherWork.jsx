@@ -15,7 +15,7 @@ export default function OtherWork() {
           <Reveal as="article" className={"card other"} delay={0.08}>
             <h3><a href={"https://github.com/Dinesh-0707/law-firm-intake"}>Intake</a></h3>
             <p className={"kind"}>AI enquiry assistant for small law firms</p>
-            <p>A Gemini agent with tool calls that checks conflicts against a Postgres database and drafts replies for a solicitor to approve. <a href={"https://law-firm-intake-sage.vercel.app/"}>Demo</a></p>
+            <p>A Gemini agent with tool calls that checks conflicts against a Postgres database and drafts replies for a solicitor to approve. Live demo temporarily offline for security maintenance.</p>
           </Reveal>
           <Reveal as="article" className={"card other"}>
             <h3><a href={"https://github.com/Dinesh-0707/british-airways-data-science-forage"}>British Airways data science</a></h3>
