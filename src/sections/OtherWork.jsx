@@ -25,7 +25,7 @@ export default function OtherWork() {
           <Reveal as="article" className={"card other"} delay={0.08}>
             <h3><a href={"https://github.com/Dinesh-0707/Quantium-data-analytics-forage"}>Quantium retail analytics</a></h3>
             <p className={"kind"}>Forage job simulation</p>
-            <p>Customer segmentation and a trial-store test showing a statistically significant sales uplift.</p>
+            <p>Customer segmentation and a trial-store test showing a sales uplift that was not statistically significant.</p>
           </Reveal>
         </div>
       </section>
