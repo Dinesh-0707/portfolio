@@ -126,7 +126,7 @@ export const PROJECTS = [
     links: [
       { label: 'Live dashboard', href: 'nyc-mobility/', primary: true },
       { label: 'dbt docs and lineage', href: 'nyc-mobility/dbt-docs/' },
-      { label: 'Code', href: 'https://github.com/Dinesh-0707/Cloud-Data-Engineering-platform' },
+      { label: 'Code', href: 'https://github.com/Dinesh-0707/nyc-mobility-lakehouse' },
     ],
     image: {
       src: 'assets/img/nyc-mobility-dashboard.png', width: 1280, height: 1010,
@@ -154,7 +154,7 @@ export const PROJECTS = [
     stack: ['Python', 'scikit-learn', 'XGBoost', 'MLflow', 'FastAPI', 'Docker', 'GitHub Actions', 'Evidently'],
     links: [
       { label: 'Live dashboard', href: 'https://churn-mlops-znk6.onrender.com/', primary: true },
-      { label: 'Code', href: 'https://github.com/Dinesh-0707/Mlops' },
+      { label: 'Code', href: 'https://github.com/Dinesh-0707/customer-churn-mlops' },
     ],
     image: {
       src: 'assets/img/mlops-drift.png', width: 1170, height: 910,

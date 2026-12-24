@@ -23,7 +23,7 @@ export default function OtherWork() {
             <p>Review sentiment analysis and a booking prediction model on 50,000 customer records (ROC-AUC 0.765).</p>
           </Reveal>
           <Reveal as="article" className={"card other"} delay={0.08}>
-            <h3><a href={"https://github.com/Dinesh-0707/Quantium-data-analytics-forage"}>Quantium retail analytics</a></h3>
+            <h3><a href={"https://github.com/Dinesh-0707/quantium-data-analytics-forage"}>Quantium retail analytics</a></h3>
             <p className={"kind"}>Forage job simulation</p>
             <p>Customer segmentation and a trial-store test showing a statistically significant sales uplift.</p>
           </Reveal>
