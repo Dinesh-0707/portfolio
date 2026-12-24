@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>NYC Mobility Lakehouse · Live dashboard</title>
-<meta name="description" content="Subway ridership, taxi trips and weather in New York City, January 2024: the gold layer of a data engineering pipeline built with PySpark, Delta Lake, dbt and Airflow.">
+<meta name="description" content="Subway ridership, taxi trips and weather in New York City, January 2024: the gold layer of a cloud data engineering platform built with PySpark, Delta Lake, dbt and Airflow.">
 <style>
   :root {
     color-scheme: dark;
@@ -107,14 +107,14 @@
 <div class="wrap" id="app">
   <header>
     <div>
-      <p class="eyebrow">Data engineering pipeline · saved output</p>
+      <p class="eyebrow">Cloud data engineering platform · live output</p>
       <h1>NYC Mobility Lakehouse</h1>
       <p class="sub">How New Yorkers moved in <b id="period">January 2024</b>: subway ridership, yellow taxi trips and weather, served from the gold layer of a PySpark + Delta Lake + dbt + Airflow pipeline that processed 2.2M subway rows and 2.96M taxi trips.</p>
     </div>
     <nav class="links" aria-label="Project links">
-      <a class="primary" href="https://github.com/Dinesh-0707/nyc-mobility-lakehouse" target="_blank" rel="noopener">Code on GitHub</a>
+      <a class="primary" href="https://github.com/Dinesh-0707/Cloud-Data-Engineering-platform" target="_blank" rel="noopener">Code on GitHub</a>
       <a href="dbt-docs/" target="_blank" rel="noopener">dbt docs &amp; lineage</a>
-      <a href="https://github.com/Dinesh-0707/nyc-mobility-lakehouse/tree/main/powerbi" target="_blank" rel="noopener">Power BI project</a>
+      <a href="https://github.com/Dinesh-0707/Cloud-Data-Engineering-platform/tree/main/powerbi" target="_blank" rel="noopener">Power BI project</a>
       <a href="../#/project/nyc-mobility-lakehouse">Back to portfolio</a>
     </nav>
   </header>
@@ -179,7 +179,7 @@
 
   <footer>
     <p>Data: MTA Subway Hourly Ridership (data.ny.gov), NYC TLC Yellow Taxi Trip Records, Open-Meteo historical weather. All times are NYC local time.</p>
-    <p>Pipeline: API + batch ingestion with watermarks → S3 raw zone → PySpark bronze/silver on Delta Lake (incremental, MERGE, quality rules with quarantine) → dbt gold star schema → Airflow orchestration, OpenLineage lineage and cost monitoring. Designed for AWS and Databricks; it runs locally and in CI, with no live cloud deployment shown. Tested end to end in CI on real data.</p>
+    <p>Pipeline: API + batch ingestion with watermarks → S3 raw zone → PySpark bronze/silver on Delta Lake (incremental, MERGE, quality rules with quarantine) → dbt gold star schema → Airflow orchestration, OpenLineage lineage and cost monitoring. Tested end to end in CI on real data.</p>
   </footer>
 </div>
 

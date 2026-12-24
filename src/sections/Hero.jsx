@@ -4,14 +4,13 @@ export default function Hero() {
   return (
     <section className="hero">
       <div className="hero-text">
-        <Reveal as="p" className="kicker">Data Science | Artificial Intelligence | Business Strategy</Reveal>
+        <Reveal as="p" className="kicker">Data &amp; AI Professional</Reveal>
         <Reveal as="h1" delay={0.05}>Dinesh Navaneethan <span className="creds">BCA, MSc</span></Reveal>
         <Reveal as="p" className="intro" delay={0.1}>
           Data and AI graduate with an MSc in Artificial Intelligence with Business Strategy from
           Aston University and a BCA in Data Science. I work across the data lifecycle: collecting
           and cleaning data, building pipelines and analysis in Python and SQL, and applying machine
           learning to produce results that support decisions.
-          Based in Birmingham, United Kingdom.
         </Reveal>
         <Reveal as="div" className="btns" delay={0.15}>
             <a className={"btn primary"} href={"mailto:dineshnavneethan@gmail.com"}>
