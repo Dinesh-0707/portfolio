@@ -179,7 +179,7 @@
 
   <footer>
     <p>Data: MTA Subway Hourly Ridership (data.ny.gov), NYC TLC Yellow Taxi Trip Records, Open-Meteo historical weather. All times are NYC local time.</p>
-    <p>Pipeline: API + batch ingestion with watermarks → S3 raw zone → PySpark bronze/silver on Delta Lake (incremental, MERGE, quality rules with quarantine) → dbt gold star schema → Airflow orchestration, OpenLineage lineage and cost monitoring. Tested end to end in CI on real data.</p>
+    <p>Pipeline: API + batch ingestion with watermarks → S3 raw zone → PySpark bronze/silver on Delta Lake (incremental, MERGE, quality rules with quarantine) → dbt gold star schema → Airflow orchestration, OpenLineage lineage and cost monitoring. Designed for AWS and Databricks; it runs locally and in CI, with no live cloud deployment shown. Tested end to end in CI on real data.</p>
   </footer>
 </div>
 
