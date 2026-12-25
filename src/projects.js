@@ -278,6 +278,7 @@ export const STRATEGY = [
       { label: 'Report (PDF)', href: 'unilever-market-entry/Unilever_Market_Entry_Report.pdf' },
       { label: 'Executive deck (PowerPoint)', href: 'unilever-market-entry/Unilever_Market_Entry_Executive_Deck.pptx' },
       { label: 'Evidence workbook (Excel)', href: 'unilever-market-entry/Unilever_Market_Entry_Evidence.xlsx' },
+      { label: 'Code', href: 'https://github.com/Dinesh-0707/unilever-market-entry' },
     ],
     image: {
       src: 'assets/img/unilever-entry.png', width: 1280, height: 720,
