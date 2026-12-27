@@ -1,0 +1,864 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Amazon: Retail Operations and Supply Chain Strategy</title><style>/* Text sizes match the executive deck: title 28, sub-heading 16, body 14, tables 13, caption 11, footer 10. Arial only. */
+/* Report typesetting for headless Chrome (A4). Palette follows the portfolio:
+   ink #08090b, paper white, accent #ffc900 on dark, #b45309 (deep amber) on white. */
+@page {
+  size: A4;
+  margin: 16mm 14mm 17mm 14mm;
+  @bottom-left { content: "Amazon: Retail Operations and Supply Chain Strategy"; font: 10pt Arial, sans-serif; color: #8a8a8a; }
+  @bottom-right { content: counter(page); font: 10pt Arial, sans-serif; color: #8a8a8a; }
+}
+@page :first { margin: 0; @bottom-left { content: none; } @bottom-right { content: none; } }
+
+* { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+html { font-family: Arial, "Helvetica Neue", Helvetica, sans-serif; font-size: 14pt; line-height: 1.45; color: #191919; }
+body { margin: 0; }
+
+/* cover */
+.cover { height: 297mm; background: #08090b; color: #f5f3ef; padding: 46mm 15mm 20mm; display: flex; flex-direction: column; page-break-after: always; }
+.cover .kicker { font: 700 11pt Arial, sans-serif; letter-spacing: .14em; text-transform: uppercase; color: #ffc900; }
+.cover h1 { font: 700 44pt/1.1 Arial, sans-serif; margin: 10mm 0 5mm; max-width: 180mm; letter-spacing: -.01em; }
+.cover .sub { font-size: 20pt; color: #c9c6bf; margin: 0; max-width: 180mm; }
+.cover .meta { margin-top: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 6mm 12mm; font-size: 13pt; color: #e8e5de; }
+.cover .meta span { display: block; font: 700 11pt Arial, sans-serif; letter-spacing: .12em; text-transform: uppercase; color: #8f8b83; margin-bottom: 1mm; }
+
+/* contents */
+.toc { page-break-after: always; }
+.toc ol { padding-left: 0; list-style: none; counter-reset: t; columns: 1; }
+.toc li { padding: 2.2mm 0; border-bottom: 1px solid #ececec; font-size: 14pt; }
+
+/* headings */
+h2 { font: 700 28pt/1.15 Arial, sans-serif; margin: 11mm 0 5mm; page-break-after: avoid; letter-spacing: -.005em; }
+h2.newpage { page-break-before: always; margin-top: 0; }
+h2.nonum { page-break-before: auto; }
+main > h2:first-child { page-break-before: auto; margin-top: 0; }
+p:has(+ ul), p:has(+ ol), p:has(+ .tw) { page-break-after: avoid; }
+h3 { font: 700 16pt/1.3 Arial, sans-serif; margin: 6mm 0 2mm; color: #08090b; page-break-after: avoid; }
+p { margin: 0 0 2.6mm; orphans: 3; widows: 3; }
+ul, ol { margin: 0 0 3mm; padding-left: 5mm; }
+li { margin-bottom: 1.2mm; }
+strong { font-weight: 700; }
+blockquote { margin: 4mm 0; padding: 4mm 5mm; background: #fdf6e3; border-radius: 3px; font-size: 14pt; page-break-inside: avoid; }
+blockquote p { margin: 0; }
+code { font: 13pt Arial, sans-serif; background: #f3f3f3; padding: 0 1mm; border-radius: 2px; }
+a { color: #92400e; text-decoration: none; }
+em { color: #555; }
+
+/* evidence tags */
+.tag { display: inline-block; font: 700 10pt/1 Arial, sans-serif; color: #6b5d48; background: #f1ece2; border-radius: 2px; padding: .8mm .9mm .6mm; vertical-align: .5pt; letter-spacing: .02em; }
+
+/* tables */
+.tw { margin: 2mm 0 4mm; }
+table { width: 100%; border-collapse: collapse; font-size: 13pt; line-height: 1.3; }
+thead { display: table-header-group; }
+tr { page-break-inside: avoid; }
+th { text-align: left; font-weight: 700; color: #08090b; border-bottom: 1.2px solid #08090b; padding: 1.6mm 1.5mm 1.4mm; vertical-align: bottom; }
+td { border-bottom: 1px solid #e7e7e7; padding: 1.5mm 1.5mm; vertical-align: top; }
+td:first-child, th:first-child { padding-left: 0; }
+
+/* figures */
+figure.chart { margin: 3mm 0 5mm; page-break-inside: avoid; }
+figure.chart svg { max-width: 100%; height: auto; display: block; }
+figcaption { font-size: 11pt; color: #666; margin-top: 1.5mm; }
+figcaption b { color: #191919; }
+
+/* on screen (the web version), show the report as a centred column of pages */
+@media screen {
+  html { background: #e9e8e4; }
+  body { max-width: 210mm; margin: 0 auto; background: #fff; box-shadow: 0 0 24px rgba(0,0,0,.08); }
+  .cover { height: auto; min-height: 260mm; }
+  .toc, main { padding: 16mm 14mm; }
+  .toc { padding-bottom: 0; }
+  h2.newpage { margin-top: 14mm; }
+}
+.refs { font-size: 11pt; line-height: 1.35; } .refs li { margin-bottom: .6mm; }
+.cover h1 { font-size: 40pt; }
+h2 { margin: 9mm 0 4mm; }
+.toc { page-break-after: auto; }
+@media screen and (max-width: 700px) { html { font-size: 12pt; } .cover { padding: 24mm 8mm 12mm; min-height: 0; } .cover h1 { font-size: 28pt; } .toc, main { padding: 8mm 6mm; } .tw, figure.chart { overflow-x: auto; } .tw table { min-width: 560px; } }
+.tw { page-break-inside: avoid; } .refs ol { padding-left: 9mm; } td:empty { min-width: 4mm; } figure.chart + .tw { margin-top: 4mm; }
+figure.chart svg{max-width:86%;margin:0 auto}figure.chart.c03 svg{max-height:165mm}figure.chart.c04 svg,figure.chart.c10 svg,figure.chart.c02 svg{max-height:118mm}.toc li{padding:1.1mm 0;font-size:13pt}td{padding:1.1mm 1.5mm}figure.chart{margin:2mm 0 3mm}h2{margin:7mm 0 3mm}</style></head><body>
+<section class="cover"><h1>Amazon: Retail Operations and Supply Chain Strategy</h1><p class="sub">Improving Efficiency, Resilience and Customer Experience</p><div class="meta"><div><span>Prepared by</span>Dinesh Navaneethan</div></div></section>
+<section class="toc"><h2 class="nonum">Contents</h2><ol><li>Executive summary</li><li>1. The question and how I answered it</li><li>2. Amazon's retail operating model</li><li>3. Performance and competitors</li><li>4. Process map</li><li>5. Bottlenecks and operational risk</li><li>6. Supply-chain strategy</li><li>7. Improvement options</li><li>8. How many sites, holding what</li><li>9. Business case</li><li>10. Implementation roadmap</li><li>11. Responsibilities</li><li>12. KPI framework</li><li>13. Risks and mitigation</li><li>Limitations and sources</li></ol></section>
+<main><h2 class="nonum">About this report</h2>
+<p>This is an independent portfolio project built from public information to 25 December 2026. It was not commissioned by Amazon and has no connection to the company. <strong>Nothing here implies that Amazon has adopted any of these recommendations.</strong> All business-case money figures are simulated. It is not investment advice.</p>
+<h2 class="newpage">Executive summary</h2>
+<p><strong>Amazon should protect its cost to serve by placing stock better before adding more places to put it.</strong></p>
+<p>Amazon is not in cost trouble today: shipping costs grew more slowly than paid units in five of the last six quarters <span class="tag">F</span>. The risk lies ahead. The delivery promise is moving to 30-minute micro-sites, rural routes and low-value everyday items, where each parcel is harder to fill and each route harder to make dense <span class="tag">A</span>.</p>
+<p><strong>What I recommend</strong> <span class="tag">R</span></p>
+<ol>
+<li><strong>Fix placement first</strong>, as a pilot with a holdout area and a stop rule.</li>
+<li><strong>Test delivery-day consolidation cheaply.</strong> It overlaps with placement and only pays with a very small incentive.</li>
+<li><strong>Invest in ergonomics and peak planning for safety</strong>, not for savings.</li>
+<li><strong>Add sites only where order density pays for them.</strong></li>
+<li><strong>Hold four disruption playbooks</strong> for peak, weather, fuel and delivery labour.</li>
+</ol>
+<p><strong>The simulated business case</strong> <span class="tag">S</span> covers one hypothetical metro same-day catchment, not Amazon.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Initiative</th>
+<th>Five-year value</th>
+<th>Chance of loss</th>
+<th>Decision</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Demand-based placement</td>
+<td>+$1.2m</td>
+<td>42%</td>
+<td>Pilot, then decide</td>
+</tr>
+<tr>
+<td>Order consolidation</td>
+<td>about zero</td>
+<td>50%</td>
+<td>Test only</td>
+</tr>
+<tr>
+<td>Ergonomics and peak labour</td>
+<td>-$2.3m</td>
+<td>over 99%</td>
+<td>Fund as a safety duty</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>This is a modest, uncertain case, and it should be read that way.</strong> Placement must remove at least 16% of extra parcels to break even. Only internal data can show whether that is achievable.</p>
+<p><strong>What I expected, and what I found.</strong> I expected placement, consolidation and returns to matter more than further buildings or robots. Placement does score highest. Consolidation adds little once placement is done, returns evidence does not concern Amazon, and automation scores low mainly on capital and lead time, not on lack of benefit. The hypothesis is only partly supported <span class="tag">A</span>.</p>
+<h2 class="newpage">1. The question and how I answered it</h2>
+<blockquote>
+<p><strong>How can Amazon keep scaling same-day and 30-minute delivery without giving back the cost-to-serve gains from regionalising its network?</strong></p>
+</blockquote>
+<p>This answers the wider question of how to strengthen the efficiency, resilience and sustainability of retail fulfilment while keeping a competitive customer experience.</p>
+<p>I read Amazon's filings, shareholder letters and sustainability report, competitor filings, and industry and academic sources. I then mapped one order from inbound stock to return, scored what can go wrong, compared eight options, simulated the number of sites, and built a business case. I had no access to Amazon sites, systems or staff.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Label</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="tag">F</span></td>
+<td>Company fact from a public source</td>
+</tr>
+<tr>
+<td><span class="tag">X</span></td>
+<td>Independent or third-party evidence</td>
+</tr>
+<tr>
+<td><span class="tag">A</span></td>
+<td>My analysis or judgement</td>
+</tr>
+<tr>
+<td><span class="tag">R</span></td>
+<td>My recommendation</td>
+</tr>
+<tr>
+<td><span class="tag">S</span></td>
+<td>Simulated figure from my own assumptions. Not Amazon data and not a forecast</td>
+</tr>
+</tbody>
+</table></div>
+<h2>2. Amazon's retail operating model</h2>
+<p>Amazon reported net sales of $716.9bn in 2025, of which AWS was $128.7bn <span class="tag">F</span>. The retail side sells its own stock and hosts independent sellers, who accounted for 61% of paid units in the third quarter of 2026 <span class="tag">F</span>.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>What customers get</th>
+<th>What operations must do <span class="tag">A</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wide selection</td>
+<td>Place many items with uneven demand</td>
+</tr>
+<tr>
+<td>Low prices</td>
+<td>Deliver low-value items at very low cost</td>
+</tr>
+<tr>
+<td>Speed</td>
+<td>Hold stock close to the customer</td>
+</tr>
+<tr>
+<td>Easy returns</td>
+<td>Run a second journey and an inspection</td>
+</tr>
+</tbody>
+</table></div>
+<h3>2.1 Network</h3>
+<p>In 2023 Amazon described moving its US network from one national pool to eight regions, and said US cost to serve per unit fell by more than $0.45 that year <span class="tag">F</span>. Regions shorten distances, but only if each holds the right stock <span class="tag">A</span>.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Tier</th>
+<th>Role</th>
+<th>Evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Large fulfilment centres</td>
+<td>Widest range, deep storage</td>
+<td>Process described for one Texas site <span class="tag">F</span></td>
+</tr>
+<tr>
+<td>Next-generation robotic centres</td>
+<td>More automation</td>
+<td>Processing time down by up to 25%, a company claim <span class="tag">F</span></td>
+</tr>
+<tr>
+<td>Same Day sites</td>
+<td>Fast delivery near cities</td>
+<td>Over 85 sites, top 90,000+ items, called the lowest cost to serve <span class="tag">F</span></td>
+</tr>
+<tr>
+<td>Amazon Now micro-sites</td>
+<td>About 30 minutes</td>
+<td>Over 300 US cities and towns <span class="tag">X</span></td>
+</tr>
+<tr>
+<td>Sortation centres, delivery stations</td>
+<td>Group parcels by destination</td>
+<td>Part of the published process <span class="tag">F</span></td>
+</tr>
+</tbody>
+</table></div>
+<h3>2.2 Delivery proposition</h3>
+<p>More than 1.5bn items reached Prime members the same day or overnight in the third quarter of 2026 <span class="tag">F</span>. Over $4bn is committed to expanding rural delivery <span class="tag">F</span>. Amazon publishes speed claims but no on-time rate or distribution of click-to-door times <span class="tag">A</span>.</p>
+<h2>3. Performance and competitors</h2>
+<figure class="chart c01"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 285" width="720" height="285" font-family="Arial, Helvetica, sans-serif" role="img"><title>Amazon shipping cost growth and paid unit growth, year on year, Q2 2025 to Q3 2026</title><defs><marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#666666"/></marker></defs><rect x="0" y="0" width="720" height="285" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/><rect x="20" y="14" width="12" height="12" rx="2" fill="#b45309" stroke="none" stroke-width="1.4"/><text x="38" y="25" font-size="13" fill="#191919" text-anchor="start">Shipping cost growth</text><rect x="200" y="14" width="12" height="12" rx="2" fill="#a8a29e" stroke="none" stroke-width="1.4"/><text x="218" y="25" font-size="13" fill="#191919" text-anchor="start">Paid unit growth</text><rect x="40" y="190.0" width="32" height="60.0" rx="3" fill="#b45309" stroke="none" stroke-width="1.4"/><text x="56" y="184.0" font-size="13" fill="#191919" text-anchor="middle">6%</text><rect x="74" y="130.0" width="32" height="120.0" rx="3" fill="#a8a29e" stroke="none" stroke-width="1.4"/><text x="90" y="124.0" font-size="13" fill="#191919" text-anchor="middle">12%</text><text x="73" y="270" font-size="13" fill="#666666" text-anchor="middle">Q2 2025</text><rect x="152" y="170.0" width="32" height="80.0" rx="3" fill="#b45309" stroke="none" stroke-width="1.4"/><text x="168" y="164.0" font-size="13" fill="#191919" text-anchor="middle">8%</text><rect x="186" y="140.0" width="32" height="110.0" rx="3" fill="#a8a29e" stroke="none" stroke-width="1.4"/><text x="202" y="134.0" font-size="13" fill="#191919" text-anchor="middle">11%</text><text x="185" y="270" font-size="13" fill="#666666" text-anchor="middle">Q3 2025</text><rect x="264" y="150.0" width="32" height="100.0" rx="3" fill="#b45309" stroke="none" stroke-width="1.4"/><text x="280" y="144.0" font-size="13" fill="#191919" text-anchor="middle">10%</text><rect x="298" y="130.0" width="32" height="120.0" rx="3" fill="#a8a29e" stroke="none" stroke-width="1.4"/><text x="314" y="124.0" font-size="13" fill="#191919" text-anchor="middle">12%</text><text x="297" y="270" font-size="13" fill="#666666" text-anchor="middle">Q4 2025</text><rect x="376" y="110.0" width="32" height="140.0" rx="3" fill="#b45309" stroke="none" stroke-width="1.4"/><text x="392" y="104.0" font-size="13" fill="#191919" text-anchor="middle">14%</text><rect x="410" y="100.0" width="32" height="150.0" rx="3" fill="#a8a29e" stroke="none" stroke-width="1.4"/><text x="426" y="94.0" font-size="13" fill="#191919" text-anchor="middle">15%</text><text x="409" y="270" font-size="13" fill="#666666" text-anchor="middle">Q1 2026</text><rect x="488" y="60.0" width="32" height="190.0" rx="3" fill="#b45309" stroke="none" stroke-width="1.4"/><text x="504" y="54.0" font-size="13" fill="#191919" text-anchor="middle">19%</text><rect x="522" y="80.0" width="32" height="170.0" rx="3" fill="#a8a29e" stroke="none" stroke-width="1.4"/><text x="538" y="74.0" font-size="13" fill="#191919" text-anchor="middle">17%</text><text x="521" y="270" font-size="13" fill="#666666" text-anchor="middle">Q2 2026</text><rect x="600" y="140.0" width="32" height="110.0" rx="3" fill="#b45309" stroke="none" stroke-width="1.4"/><text x="616" y="134.0" font-size="13" fill="#191919" text-anchor="middle">11%</text><rect x="634" y="130.0" width="32" height="120.0" rx="3" fill="#a8a29e" stroke="none" stroke-width="1.4"/><text x="650" y="124.0" font-size="13" fill="#191919" text-anchor="middle">12%</text><text x="633" y="270" font-size="13" fill="#666666" text-anchor="middle">Q3 2026</text><path d="M30 250H700" fill="none" stroke="#e6e6e6" stroke-width="1.4"/></svg><figcaption><b>Figure 1.</b> Shipping cost growth and paid unit growth, year on year <span class="tag">F</span></figcaption></figure>
+<p>Shipping costs grew faster than units only in the second quarter of 2026, which included Prime Day <span class="tag">F</span>. In the third quarter, management said they grew 8% excluding fuel and line-haul inflation, against 12% for units <span class="tag">F</span>. That implies an underlying cost per unit about 3.6% lower <span class="tag">A</span>.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Measure</th>
+<th>What public data allows</th>
+<th>Confidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Order fulfilment time</td>
+<td>Speed claims only</td>
+<td>Low</td>
+</tr>
+<tr>
+<td>Inventory turnover</td>
+<td>About 9.8 times in 2025, a proxy <span class="tag">A</span></td>
+<td>Low to medium</td>
+</tr>
+<tr>
+<td>Delivery reliability</td>
+<td>Not disclosed</td>
+<td>None</td>
+</tr>
+<tr>
+<td>Cost to serve</td>
+<td>Shipping 17.5% and fulfilment 18.5% of non-AWS sales, against 18.1% and 18.6% in 2024 <span class="tag">A</span></td>
+<td>Direction only</td>
+</tr>
+<tr>
+<td>Returns rate</td>
+<td>Not disclosed. Industry estimate 19.3% of US online sales <span class="tag">X</span></td>
+<td>None for Amazon</td>
+</tr>
+<tr>
+<td>Capacity utilisation</td>
+<td>Not disclosed</td>
+<td>None</td>
+</tr>
+<tr>
+<td>Customer satisfaction</td>
+<td>ACSI online retail index 82, down from 83 <span class="tag">X</span></td>
+<td>Medium</td>
+</tr>
+<tr>
+<td>Resilience</td>
+<td>No published measure</td>
+<td>Judgement only</td>
+</tr>
+</tbody>
+</table></div>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Competitor</th>
+<th>Observation</th>
+<th>Lesson for Amazon <span class="tag">A</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Walmart</td>
+<td>Inventory turnover about 9.3 times; 192 US distribution facilities besides its stores <span class="tag">F</span><span class="tag">A</span></td>
+<td>Stores give it delivery points near customers that Amazon must build</td>
+</tr>
+<tr>
+<td>JD.com</td>
+<td>Fulfilment cost rose from 6.1% to 6.7% of revenue; inventory days from 31.5 to 37.8 <span class="tag">F</span><span class="tag">A</span></td>
+<td>Owning logistics did not stop cost and stock days rising in 2025</td>
+</tr>
+<tr>
+<td>Alibaba</td>
+<td>Quick commerce revenue up 47% <span class="tag">A</span></td>
+<td>Very fast delivery is now a contested market, not a niche</td>
+</tr>
+</tbody>
+</table></div>
+<p>The companies define costs differently and serve different markets, so these are context, not a ranking.</p>
+<h2>4. Process map</h2>
+<figure class="chart c03"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 878" width="720" height="878" font-family="Arial, Helvetica, sans-serif" role="img"><title>Swimlane map of one US everyday-essentials order, from inbound stock to return</title><defs><marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#666666"/></marker></defs><rect x="0" y="0" width="720" height="878" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/><rect x="8" y="8" width="170" height="30" rx="4" fill="#191919" stroke="none" stroke-width="1.4"/><text x="93.0" y="28" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700">Customer</text><rect x="8" y="44" width="170" height="768" rx="4" fill="#f7f6f3" stroke="none" stroke-width="1.4"/><rect x="184" y="8" width="170" height="30" rx="4" fill="#191919" stroke="none" stroke-width="1.4"/><text x="269.0" y="28" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700">Planning systems</text><rect x="184" y="44" width="170" height="768" rx="4" fill="#f7f6f3" stroke="none" stroke-width="1.4"/><rect x="360" y="8" width="170" height="30" rx="4" fill="#191919" stroke="none" stroke-width="1.4"/><text x="445.0" y="28" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700">Fulfilment site</text><rect x="360" y="44" width="170" height="768" rx="4" fill="#f7f6f3" stroke="none" stroke-width="1.4"/><rect x="536" y="8" width="170" height="30" rx="4" fill="#191919" stroke="none" stroke-width="1.4"/><text x="621.0" y="28" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700">Transport</text><rect x="536" y="44" width="170" height="768" rx="4" fill="#f7f6f3" stroke="none" stroke-width="1.4"/><path d="M445.0 120V135H269.0V148" fill="none" stroke="#666666" stroke-width="1.4" marker-end="url(#a2)"/><path d="M269.0 216V231H445.0V244" fill="none" stroke="#666666" stroke-width="1.4" marker-end="url(#a2)"/><path d="M445.0 312V327H93.0V340" fill="none" stroke="#666666" stroke-width="1.4" marker-end="url(#a2)"/><path d="M93.0 408V423H445.0V436" fill="none" stroke="#666666" stroke-width="1.4" marker-end="url(#a2)"/><path d="M445.0 504V532" fill="none" stroke="#666666" stroke-width="1.4" marker-end="url(#a2)"/><path d="M445.0 600V615H621.0V628" fill="none" stroke="#666666" stroke-width="1.4" marker-end="url(#a2)"/><path d="M621.0 696V711H93.0V724" fill="none" stroke="#666666" stroke-width="1.4" marker-end="url(#a2)"/><path d="M93.0 792V808H710V230H475.0V244" fill="none" stroke="#b45309" stroke-width="1.4" marker-end="url(#a2)" stroke-dasharray="5 4"/><text x="704" y="822" font-size="12" fill="#b45309" text-anchor="end">Resellable returns go back into stock</text><rect x="368" y="54" width="154" height="66" rx="4" fill="#ffffff" stroke="#191919" stroke-width="1.4"/><text x="377" y="73" font-size="13" fill="#191919" text-anchor="start" font-weight="700">1. Inbound receiving</text><text x="377" y="111" font-size="11" fill="#b45309" text-anchor="start">Risks: B04, B14</text><rect x="192" y="150" width="154" height="66" rx="4" fill="#ffffff" stroke="#191919" stroke-width="1.4" stroke-dasharray="6 4"/><text x="201" y="169" font-size="13" fill="#191919" text-anchor="start" font-weight="700">2. Network placement</text><text x="201" y="207" font-size="11" fill="#b45309" text-anchor="start">Risks: B01</text><rect x="368" y="246" width="154" height="66" rx="4" fill="#ffffff" stroke="#191919" stroke-width="1.4"/><text x="377" y="265" font-size="13" fill="#191919" text-anchor="start" font-weight="700">3. Stow and storage</text><text x="377" y="303" font-size="11" fill="#b45309" text-anchor="start">Risks: B06</text><rect x="16" y="342" width="154" height="66" rx="4" fill="#ffffff" stroke="#191919" stroke-width="1.4" stroke-dasharray="6 4"/><text x="25" y="361" font-size="13" fill="#191919" text-anchor="start" font-weight="700">4. Order and delivery</text><text x="25" y="377" font-size="13" fill="#191919" text-anchor="start" font-weight="700">promise</text><text x="25" y="399" font-size="11" fill="#b45309" text-anchor="start">Risks: B02, B03</text><rect x="368" y="438" width="154" height="66" rx="4" fill="#ffffff" stroke="#191919" stroke-width="1.4"/><text x="377" y="457" font-size="13" fill="#191919" text-anchor="start" font-weight="700">5. Pick, pack and</text><text x="377" y="473" font-size="13" fill="#191919" text-anchor="start" font-weight="700">label</text><text x="377" y="495" font-size="11" fill="#b45309" text-anchor="start">Risks: B05</text><rect x="368" y="534" width="154" height="66" rx="4" fill="#ffffff" stroke="#191919" stroke-width="1.4"/><text x="377" y="553" font-size="13" fill="#191919" text-anchor="start" font-weight="700">6. Sort and dispatch</text><text x="377" y="591" font-size="11" fill="#b45309" text-anchor="start">Risks: B13</text><rect x="544" y="630" width="154" height="66" rx="4" fill="#ffffff" stroke="#191919" stroke-width="1.4"/><text x="553" y="649" font-size="13" fill="#191919" text-anchor="start" font-weight="700">7. Line haul and last</text><text x="553" y="665" font-size="13" fill="#191919" text-anchor="start" font-weight="700">mile</text><text x="553" y="687" font-size="11" fill="#b45309" text-anchor="start">Risks: B09, B10, B11, B12</text><rect x="16" y="726" width="154" height="66" rx="4" fill="#ffffff" stroke="#191919" stroke-width="1.4"/><text x="25" y="745" font-size="13" fill="#191919" text-anchor="start" font-weight="700">8. Returns</text><text x="25" y="783" font-size="11" fill="#b45309" text-anchor="start">Risks: B07, B08</text><rect x="12" y="850" width="34" height="18" rx="4" fill="#ffffff" stroke="#191919" stroke-width="1.4"/><text x="54" y="863" font-size="12" fill="#191919" text-anchor="start">Documented by Amazon</text><rect x="230" y="850" width="34" height="18" rx="4" fill="#ffffff" stroke="#191919" stroke-width="1.4" stroke-dasharray="6 4"/><text x="272" y="863" font-size="12" fill="#191919" text-anchor="start">Assumed (my reconstruction)</text><text x="500" y="863" font-size="12" fill="#b45309" text-anchor="start">B01 to B14: see failure scoring</text></svg><figcaption><b>Figure 2.</b> One US everyday-essentials order. Dashed boxes are my reconstruction <span class="tag">A</span></figcaption></figure>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Route</th>
+<th>Range</th>
+<th>Promise</th>
+<th>Where it can break <span class="tag">A</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Large fulfilment centre</td>
+<td>Millions of items</td>
+<td>Next day or later</td>
+<td>Distance; split orders</td>
+</tr>
+<tr>
+<td>Same Day site</td>
+<td>Top 90,000+ items</td>
+<td>Same day or overnight</td>
+<td>Item not held locally; peak sortation</td>
+</tr>
+<tr>
+<td>Amazon Now micro-site</td>
+<td>Thousands of items</td>
+<td>About 30 minutes</td>
+<td>Small baskets, low density, stock-outs</td>
+</tr>
+</tbody>
+</table></div>
+<h2>5. Bottlenecks and operational risk</h2>
+<p>No bottleneck can be measured from outside, because station rates, queue times and arrival patterns are not public. The table says where to look.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Step</th>
+<th>What limits it <span class="tag">A</span></th>
+<th>What to measure</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Inbound receiving</td>
+<td>Dock and receiving labour; quality of inbound shipments</td>
+<td>Dock-to-stock hours; share of inbound with defects</td>
+</tr>
+<tr>
+<td>2. Network placement</td>
+<td>Forecast accuracy; space in the right site</td>
+<td>Forecast error by SKU and region; share of orders filled from the home region</td>
+</tr>
+<tr>
+<td>3. Stow and storage</td>
+<td>Stow labour and station rate; cube space</td>
+<td>Stow rate; bin fill; recordable injury rate at stow</td>
+</tr>
+<tr>
+<td>4. Order and delivery promise</td>
+<td>Stock visibility and cut-off times</td>
+<td>Parcels per order; promise hit rate</td>
+</tr>
+<tr>
+<td>5. Pick, pack and label</td>
+<td>Pick and pack station rate at peak</td>
+<td>Units per labour hour; queue time; packaging per parcel</td>
+</tr>
+<tr>
+<td>6. Sort and dispatch</td>
+<td>Sorter capacity and departure times</td>
+<td>Share of parcels missing planned departure</td>
+</tr>
+<tr>
+<td>7. Line haul and last mile</td>
+<td>Drivers, vehicles, stop density, fuel</td>
+<td>Stops per route hour; first-attempt delivery rate; cost per parcel</td>
+</tr>
+<tr>
+<td>8. Returns</td>
+<td>Inspection capacity and time to decision</td>
+<td>Returns rate by category and delivery speed; days to disposition; value recovered</td>
+</tr>
+</tbody>
+</table></div>
+<h3>5.1 Failure scoring</h3>
+<p>I scored 14 failure modes from 1 to 5 for severity, likelihood and difficulty of detection, and multiplied the three. To test the ranking I moved every score by up to one point, 20,000 times.</p>
+<figure class="chart c04"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" width="720" height="480" font-family="Arial, Helvetica, sans-serif" role="img"><title>Failure modes ranked by priority number, with share of 20,000 perturbed trials in the top five</title><defs><marker id="a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#666666"/></marker></defs><rect x="0" y="0" width="720" height="480" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/><text x="250" y="22" font-size="12" fill="#666666" text-anchor="start">Priority number (severity × likelihood × detection)</text><text x="712" y="22" font-size="12" fill="#666666" text-anchor="end">In top five</text><text x="8" y="51" font-size="12" fill="#666666" text-anchor="start">B01</text><text x="44" y="51" font-size="12" fill="#191919" text-anchor="start">Stock placed in the wrong region or tier</text><rect x="338" y="38" width="259.20000000000005" height="18" rx="3" fill="#b45309" stroke="none" stroke-width="1.4"/><text x="603.2" y="52" font-size="12" fill="#191919" text-anchor="start">48</text><text x="712" y="52" font-size="12" fill="#191919" text-anchor="end">71%</text><text x="8" y="82" font-size="12" fill="#666666" text-anchor="start">B06</text><text x="44" y="82" font-size="12" fill="#191919" text-anchor="start">Injury from repetitive high-pace work</text><rect x="338" y="69" width="243.00000000000003" height="18" rx="3" fill="#b45309" stroke="none" stroke-width="1.4"/><text x="587.0" y="83" font-size="12" fill="#191919" text-anchor="start">45</text><text x="712" y="83" font-size="12" fill="#191919" text-anchor="end">59%</text><text x="8" y="113" font-size="12" fill="#666666" text-anchor="start">B03</text><text x="44" y="113" font-size="12" fill="#191919" text-anchor="start">Micro-site lacks an item in the basket</text><rect x="338" y="100" width="194.4" height="18" rx="3" fill="#a8a29e" stroke="none" stroke-width="1.4"/><text x="538.4" y="114" font-size="12" fill="#191919" text-anchor="start">36</text><text x="712" y="114" font-size="12" fill="#191919" text-anchor="end">45%</text><text x="8" y="144" font-size="12" fill="#666666" text-anchor="start">B12</text><text x="44" y="144" font-size="12" fill="#191919" text-anchor="start">Severe weather closes sites or routes</text><rect x="338" y="131" width="194.4" height="18" rx="3" fill="#a8a29e" stroke="none" stroke-width="1.4"/><text x="538.4" y="145" font-size="12" fill="#191919" text-anchor="start">36</text><text x="712" y="145" font-size="12" fill="#191919" text-anchor="end">44%</text><text x="8" y="175" font-size="12" fill="#666666" text-anchor="start">B09</text><text x="44" y="175" font-size="12" fill="#191919" text-anchor="start">Delivery labour dispute or employment ruling</text><rect x="338" y="162" width="194.4" height="18" rx="3" fill="#a8a29e" stroke="none" stroke-width="1.4"/><text x="538.4" y="176" font-size="12" fill="#191919" text-anchor="start">36</text><text x="712" y="176" font-size="12" fill="#191919" text-anchor="end">44%</text><text x="8" y="206" font-size="12" fill="#666666" text-anchor="start">B07</text><text x="44" y="206" font-size="12" fill="#191919" text-anchor="start">Faster promises raise avoidable returns</text><rect x="338" y="193" width="194.4" height="18" rx="3" fill="#a8a29e" stroke="none" stroke-width="1.4"/><text x="538.4" y="207" font-size="12" fill="#191919" text-anchor="start">36</text><text x="712" y="207" font-size="12" fill="#191919" text-anchor="end">44%</text><text x="8" y="237" font-size="12" fill="#666666" text-anchor="start">B05</text><text x="44" y="237" font-size="12" fill="#191919" text-anchor="start">Peak-season capacity or staffing shortfall</text><rect x="338" y="224" width="172.8" height="18" rx="3" fill="#a8a29e" stroke="none" stroke-width="1.4"/><text x="516.8" y="238" font-size="12" fill="#191919" text-anchor="start">32</text><text x="712" y="238" font-size="12" fill="#191919" text-anchor="end">37%</text><text x="8" y="268" font-size="12" fill="#666666" text-anchor="start">B02</text><text x="44" y="268" font-size="12" fill="#191919" text-anchor="start">One order filled from several sites</text><rect x="338" y="255" width="172.8" height="18" rx="3" fill="#a8a29e" stroke="none" stroke-width="1.4"/><text x="516.8" y="269" font-size="12" fill="#191919" text-anchor="start">32</text><text x="712" y="269" font-size="12" fill="#191919" text-anchor="end">37%</text><text x="8" y="299" font-size="12" fill="#666666" text-anchor="start">B04</text><text x="44" y="299" font-size="12" fill="#191919" text-anchor="start">Late or non-compliant inbound stock</text><rect x="338" y="286" width="145.8" height="18" rx="3" fill="#a8a29e" stroke="none" stroke-width="1.4"/><text x="489.8" y="300" font-size="12" fill="#191919" text-anchor="start">27</text><text x="712" y="300" font-size="12" fill="#191919" text-anchor="end">24%</text><text x="8" y="330" font-size="12" fill="#666666" text-anchor="start">B14</text><text x="44" y="330" font-size="12" fill="#191919" text-anchor="start">Trade measures disrupt imported supply</text><rect x="338" y="317" width="145.8" height="18" rx="3" fill="#a8a29e" stroke="none" stroke-width="1.4"/><text x="489.8" y="331" font-size="12" fill="#191919" text-anchor="start">27</text><text x="712" y="331" font-size="12" fill="#191919" text-anchor="end">23%</text><text x="8" y="361" font-size="12" fill="#666666" text-anchor="start">B08</text><text x="44" y="361" font-size="12" fill="#191919" text-anchor="start">Returned stock waits too long for a decision</text><rect x="338" y="348" width="145.8" height="18" rx="3" fill="#a8a29e" stroke="none" stroke-width="1.4"/><text x="489.8" y="362" font-size="12" fill="#191919" text-anchor="start">27</text><text x="712" y="362" font-size="12" fill="#191919" text-anchor="end">23%</text><text x="8" y="392" font-size="12" fill="#666666" text-anchor="start">B13</text><text x="44" y="392" font-size="12" fill="#191919" text-anchor="start">Automation or system failure at a large site</text><rect x="338" y="379" width="129.60000000000002" height="18" rx="3" fill="#a8a29e" stroke="none" stroke-width="1.4"/><text x="473.6" y="393" font-size="12" fill="#191919" text-anchor="start">24</text><text x="712" y="393" font-size="12" fill="#191919" text-anchor="end">19%</text><text x="8" y="423" font-size="12" fill="#666666" text-anchor="start">B10</text><text x="44" y="423" font-size="12" fill="#191919" text-anchor="start">Low drop density on rural routes</text><rect x="338" y="410" width="129.60000000000002" height="18" rx="3" fill="#a8a29e" stroke="none" stroke-width="1.4"/><text x="473.6" y="424" font-size="12" fill="#191919" text-anchor="start">24</text><text x="712" y="424" font-size="12" fill="#191919" text-anchor="end">19%</text><text x="8" y="454" font-size="12" fill="#666666" text-anchor="start">B11</text><text x="44" y="454" font-size="12" fill="#191919" text-anchor="start">Fuel and line-haul price shock</text><rect x="338" y="441" width="86.4" height="18" rx="3" fill="#a8a29e" stroke="none" stroke-width="1.4"/><text x="430.4" y="455" font-size="12" fill="#191919" text-anchor="start">16</text><text x="712" y="455" font-size="12" fill="#191919" text-anchor="end">11%</text></svg><figcaption><b>Figure 3.</b> Failure modes by priority number, with the share of trials in the top five <span class="tag">A</span></figcaption></figure>
+<ul>
+<li><strong>Stock in the wrong region or tier</strong> ranks first and stays in the top five most often.</li>
+<li><strong>Injury from high-pace work</strong> ranks second on its severity. A Senate majority staff report alleges rates more than 30% above the industry average in 2023; Amazon disputes it, and I could not read the report itself <span class="tag">X</span>.</li>
+<li><strong>Below those two, the order is not secure.</strong></li>
+</ul>
+<h3>5.2 What drives cost to serve</h3>
+<figure class="chart c02"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 484" width="720" height="484" font-family="Arial, Helvetica, sans-serif" role="img"><title>Drivers of cost to serve per delivered unit, linked to failure modes</title><defs><marker id="a4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#666666"/></marker></defs><rect x="0" y="0" width="720" height="484" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/><rect x="16" y="184" width="190" height="76" rx="4" fill="#fdf6e3" stroke="#b45309" stroke-width="1.4"/><text x="111" y="214" font-size="14" fill="#191919" text-anchor="middle" font-weight="700">Cost to serve per</text><text x="111" y="232" font-size="14" fill="#191919" text-anchor="middle" font-weight="700">delivered unit</text><path d="M206 222H236V44H266" fill="none" stroke="#666666" stroke-width="1.4" marker-end="url(#a4)"/><rect x="268" y="16" width="436" height="56" rx="4" fill="#ffffff" stroke="#b45309" stroke-width="1.4"/><text x="282" y="38" font-size="14" fill="#191919" text-anchor="start" font-weight="700">Distance per unit</text><text x="282" y="59" font-size="12" fill="#666666" text-anchor="start">Is stock in the right region and tier?</text><text x="692" y="38" font-size="12" fill="#666666" text-anchor="end">B01</text><path d="M206 222H236V114H266" fill="none" stroke="#666666" stroke-width="1.4" marker-end="url(#a4)"/><rect x="268" y="86" width="436" height="56" rx="4" fill="#ffffff" stroke="#b45309" stroke-width="1.4"/><text x="282" y="108" font-size="14" fill="#191919" text-anchor="start" font-weight="700">Units per parcel</text><text x="282" y="129" font-size="12" fill="#666666" text-anchor="start">Is one order one parcel?</text><text x="692" y="108" font-size="12" fill="#666666" text-anchor="end">B02, B03</text><path d="M206 222H236V184H266" fill="none" stroke="#666666" stroke-width="1.4" marker-end="url(#a4)"/><rect x="268" y="156" width="436" height="56" rx="4" fill="#ffffff" stroke="#a8a29e" stroke-width="1.4"/><text x="282" y="178" font-size="14" fill="#191919" text-anchor="start" font-weight="700">Drops per route</text><text x="282" y="199" font-size="12" fill="#666666" text-anchor="start">Is there enough density to fill a route?</text><text x="692" y="178" font-size="12" fill="#666666" text-anchor="end">B09, B10</text><path d="M206 222H236V254H266" fill="none" stroke="#666666" stroke-width="1.4" marker-end="url(#a4)"/><rect x="268" y="226" width="436" height="56" rx="4" fill="#ffffff" stroke="#a8a29e" stroke-width="1.4"/><text x="282" y="248" font-size="14" fill="#191919" text-anchor="start" font-weight="700">Handling and station productivity</text><text x="282" y="269" font-size="12" fill="#666666" text-anchor="start">Can sites absorb peak, safely?</text><text x="692" y="248" font-size="12" fill="#666666" text-anchor="end">B05, B06, B13</text><path d="M206 222H236V324H266" fill="none" stroke="#666666" stroke-width="1.4" marker-end="url(#a4)"/><rect x="268" y="296" width="436" height="56" rx="4" fill="#ffffff" stroke="#b45309" stroke-width="1.4"/><text x="282" y="318" font-size="14" fill="#191919" text-anchor="start" font-weight="700">Second journeys</text><text x="282" y="339" font-size="12" fill="#666666" text-anchor="start">How much comes back, and what is it worth?</text><text x="692" y="318" font-size="12" fill="#666666" text-anchor="end">B07, B08</text><path d="M206 222H236V394H266" fill="none" stroke="#666666" stroke-width="1.4" marker-end="url(#a4)"/><rect x="268" y="366" width="436" height="56" rx="4" fill="#ffffff" stroke="#a8a29e" stroke-width="1.4"/><text x="282" y="388" font-size="14" fill="#191919" text-anchor="start" font-weight="700">Input prices and shocks</text><text x="282" y="409" font-size="12" fill="#666666" text-anchor="start">Fuel, wages, weather, trade measures</text><text x="692" y="388" font-size="12" fill="#666666" text-anchor="end">B11, B12, B14</text><text x="268" y="450" font-size="12" fill="#b45309" text-anchor="start">Amber: the drivers my working hypothesis points to.</text><text x="268" y="470" font-size="12" fill="#666666" text-anchor="start">Inbound reliability (B04) feeds distance and units per parcel.</text></svg><figcaption><b>Figure 4.</b> Six drivers of cost per delivered unit, linked to failure modes <span class="tag">A</span></figcaption></figure>
+<p>The tree organises the questions. No public data says how much each branch contributes.</p>
+<h2>6. Supply-chain strategy</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Area</th>
+<th>Position today</th>
+<th>Recommendation <span class="tag">R</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Network design</strong></td>
+<td>Eight US regions; over 85 Same Day sites; micro-sites in 300+ places <span class="tag">F</span><span class="tag">X</span></td>
+<td>Add sites where order density pays for them, not to a coverage target</td>
+</tr>
+<tr>
+<td><strong>Supplier relationships</strong></td>
+<td>Few long-term arrangements with most suppliers; sellers are 61% of paid units <span class="tag">F</span></td>
+<td>Score inbound reliability; second sources for critical items</td>
+</tr>
+<tr>
+<td><strong>Inventory positioning</strong></td>
+<td>Inventory $38.3bn at end 2025; placement named as a shipping cost driver <span class="tag">F</span></td>
+<td>Set explicit rules for which items sit at which tier; review weekly</td>
+</tr>
+<tr>
+<td><strong>Logistics capacity</strong></td>
+<td>Own network plus a limited number of shipping companies <span class="tag">F</span></td>
+<td>Plan peak capacity by area; keep a tested backup carrier</td>
+</tr>
+<tr>
+<td><strong>Last-mile delivery</strong></td>
+<td>Delivery partners, carriers and rural expansion of over $4bn <span class="tag">F</span></td>
+<td>Raise drops per route through delivery-day choice; track the labour case</td>
+</tr>
+<tr>
+<td><strong>Automation and robotics</strong></td>
+<td>Over one million robots; next-generation sites claim up to 25% faster processing <span class="tag">F</span></td>
+<td>Expand at gates: measured cost, injury rate and uptime against claims</td>
+</tr>
+<tr>
+<td><strong>Sustainability and emissions</strong></td>
+<td>Emissions per shipped unit down 7%; transport emissions up 11.5% <span class="tag">F</span><span class="tag">A</span></td>
+<td>Report absolute transport emissions beside intensity; count parcels avoided</td>
+</tr>
+<tr>
+<td><strong>Disruption management</strong></td>
+<td>Weather, fuel, trade and labour listed or seen in 2026 <span class="tag">F</span><span class="tag">X</span></td>
+<td>Four playbooks with named triggers and owners</td>
+</tr>
+</tbody>
+</table></div>
+<h3>6.1 Sustainability</h3>
+<p>Emissions per shipped unit fell 7% in 2025, while upstream and downstream transport emissions rose 11.5% to 14.9 million tonnes <span class="tag">F</span><span class="tag">A</span>. Amazon reports 52,700 electric delivery vans and 2.4bn packages delivered by them <span class="tag">F</span>. The total footprint rose 16%, which includes the AWS build-out <span class="tag">F</span>. Fewer parcels and shorter trips help both cost and emissions, so placement should be tracked for both <span class="tag">R</span>.</p>
+<h3>6.2 Resilience scenarios</h3>
+<p>Amazon's annual report names disasters, weather, labour and trade disputes, and limited shipping partners as risks <span class="tag">F</span>. In 2026 it added a 3.5% fuel and logistics surcharge for sellers <span class="tag">X</span>. A December 2026 labour board regional complaint alleges that Amazon jointly employs drivers at one Illinois station; it is an allegation, not a ruling <span class="tag">X</span>.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Scenario</th>
+<th>Early trigger</th>
+<th>Prepared response <span class="tag">R</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Peak demand above plan</strong></td>
+<td>Forecast beaten by more than plan allows</td>
+<td>Pre-position top items; earlier hiring; narrow the fastest promise by area</td>
+</tr>
+<tr>
+<td><strong>Severe weather closes a site</strong></td>
+<td>Weather warning for a site or corridor</td>
+<td>Shift demand to neighbouring sites; reset promises early and tell customers</td>
+</tr>
+<tr>
+<td><strong>Fuel price shock</strong></td>
+<td>Fuel index moves past a set band</td>
+<td>Raise delivery-day consolidation; fuller trailers; review surcharge</td>
+</tr>
+<tr>
+<td><strong>Delivery labour disruption</strong></td>
+<td>Notice of action or adverse ruling</td>
+<td>Carrier backup; reduce same-day range in the area</td>
+</tr>
+</tbody>
+</table></div>
+<h2>7. Improvement options</h2>
+<p>Eight options, named in the chart below, were scored on cost to serve (25%), customer experience (20%), resilience (20%), ease of delivery (15%), sustainability (10%) and safety (10%).</p>
+<figure class="chart c05"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 294" width="720" height="294" font-family="Arial, Helvetica, sans-serif" role="img"><title>Eight options by weighted score, with share of random-weight trials in the top two</title><defs><marker id="a5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#666666"/></marker></defs><rect x="0" y="0" width="720" height="294" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/><text x="346" y="22" font-size="12" fill="#666666" text-anchor="start">Weighted score (1 to 5)</text><text x="712" y="22" font-size="12" fill="#666666" text-anchor="end">In top two</text><text x="8" y="51" font-size="12" fill="#666666" text-anchor="start">O1</text><text x="40" y="51" font-size="12" fill="#191919" text-anchor="start">Demand-based placement across tiers</text><rect x="346" y="38" width="237.6" height="18" rx="3" fill="#b45309" stroke="none" stroke-width="1.4"/><text x="589.6" y="52" font-size="12" fill="#191919" text-anchor="start">3.60</text><text x="712" y="52" font-size="12" fill="#191919" text-anchor="end">56%</text><text x="8" y="82" font-size="12" fill="#666666" text-anchor="start">O2</text><text x="40" y="82" font-size="12" fill="#191919" text-anchor="start">Order consolidation and delivery-day choice</text><rect x="346" y="69" width="207.9" height="18" rx="3" fill="#b45309" stroke="none" stroke-width="1.4"/><text x="559.9" y="83" font-size="12" fill="#191919" text-anchor="start">3.15</text><text x="712" y="83" font-size="12" fill="#191919" text-anchor="end">40%</text><text x="8" y="113" font-size="12" fill="#666666" text-anchor="start">O8</text><text x="40" y="113" font-size="12" fill="#191919" text-anchor="start">Disruption playbooks</text><rect x="346" y="100" width="188.1" height="18" rx="3" fill="#a8a29e" stroke="none" stroke-width="1.4"/><text x="540.1" y="114" font-size="12" fill="#191919" text-anchor="start">2.85</text><text x="712" y="114" font-size="12" fill="#191919" text-anchor="end">26%</text><text x="8" y="144" font-size="12" fill="#666666" text-anchor="start">O3</text><text x="40" y="144" font-size="12" fill="#191919" text-anchor="start">Tighter micro-site assortment</text><rect x="346" y="131" width="188.1" height="18" rx="3" fill="#a8a29e" stroke="none" stroke-width="1.4"/><text x="540.1" y="145" font-size="12" fill="#191919" text-anchor="start">2.85</text><text x="712" y="145" font-size="12" fill="#191919" text-anchor="end">14%</text><text x="8" y="175" font-size="12" fill="#666666" text-anchor="start">O7</text><text x="40" y="175" font-size="12" fill="#191919" text-anchor="start">Ergonomics and peak labour planning</text><rect x="346" y="162" width="181.5" height="18" rx="3" fill="#a8a29e" stroke="none" stroke-width="1.4"/><text x="533.5" y="176" font-size="12" fill="#191919" text-anchor="start">2.75</text><text x="712" y="176" font-size="12" fill="#191919" text-anchor="end">24%</text><text x="8" y="206" font-size="12" fill="#666666" text-anchor="start">O6</text><text x="40" y="206" font-size="12" fill="#191919" text-anchor="start">Gated robotics deployment</text><rect x="346" y="193" width="181.5" height="18" rx="3" fill="#a8a29e" stroke="none" stroke-width="1.4"/><text x="533.5" y="207" font-size="12" fill="#191919" text-anchor="start">2.75</text><text x="712" y="207" font-size="12" fill="#191919" text-anchor="end">18%</text><text x="8" y="237" font-size="12" fill="#666666" text-anchor="start">O5</text><text x="40" y="237" font-size="12" fill="#191919" text-anchor="start">Supplier and seller inbound reliability</text><rect x="346" y="224" width="181.5" height="18" rx="3" fill="#a8a29e" stroke="none" stroke-width="1.4"/><text x="533.5" y="238" font-size="12" fill="#191919" text-anchor="start">2.75</text><text x="712" y="238" font-size="12" fill="#191919" text-anchor="end">10%</text><text x="8" y="268" font-size="12" fill="#666666" text-anchor="start">O4</text><text x="40" y="268" font-size="12" fill="#191919" text-anchor="start">Returns prevention and faster disposition</text><rect x="346" y="255" width="178.2" height="18" rx="3" fill="#a8a29e" stroke="none" stroke-width="1.4"/><text x="530.2" y="269" font-size="12" fill="#191919" text-anchor="start">2.70</text><text x="712" y="269" font-size="12" fill="#191919" text-anchor="end">13%</text></svg><figcaption><b>Figure 5.</b> Weighted score, with the share of random-weight trials in the top two <span class="tag">A</span></figcaption></figure>
+<p>Placement leads on the chosen weights and on cost-led, customer-led and equal weights. It is third when resilience is weighted most, behind disruption playbooks and ergonomics. That is why the playbooks sit in the roadmap although they were not costed.</p>
+<h2>8. How many sites, holding what</h2>
+<p>A seeded model of one catchment compares delivery distance, second parcels, safety stock and site space <span class="tag">S</span>. All its parameters are assumptions.</p>
+<figure class="chart c06"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 352" width="760" height="352" font-family="Arial, Helvetica, sans-serif" role="img"><title>Simulated cost per order by number of sites at three order densities</title><defs><marker id="a6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#666666"/></marker></defs><rect x="0" y="0" width="760" height="352" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/><text x="8" y="18" font-size="12" fill="#666666" text-anchor="start">SIMULATED cost per order, USD (cheapest item range at each site count)</text><path d="M60 300H640" fill="none" stroke="#e6e6e6" stroke-width="1.4"/><text x="50" y="304" font-size="12" fill="#666666" text-anchor="end">4</text><path d="M60 228H640" fill="none" stroke="#e6e6e6" stroke-width="1.4"/><text x="50" y="232" font-size="12" fill="#666666" text-anchor="end">6</text><path d="M60 156H640" fill="none" stroke="#e6e6e6" stroke-width="1.4"/><text x="50" y="160" font-size="12" fill="#666666" text-anchor="end">8</text><path d="M60 84H640" fill="none" stroke="#e6e6e6" stroke-width="1.4"/><text x="50" y="88" font-size="12" fill="#666666" text-anchor="end">10</text><path d="M70 161.4L150 156.4L230 141.8L310 130.7L470 92.7L630 61.7" fill="none" stroke="#a8a29e" stroke-width="2.5"/><circle cx="70" cy="161.4" r="6" fill="#a8a29e" stroke="#ffffff" stroke-width="2"/><text x="640" y="65.7" font-size="12" fill="#191919" text-anchor="start">10,000 orders a day</text><path d="M70 187.9L150 209.4L230 218.4L310 223.8L470 207.0L630 192.1" fill="none" stroke="#b45309" stroke-width="2.5"/><circle cx="310" cy="223.8" r="6" fill="#b45309" stroke="#ffffff" stroke-width="2"/><text x="640" y="196.1" font-size="12" fill="#191919" text-anchor="start">30,000 orders a day</text><path d="M70 196.8L150 227.1L230 244.9L310 259.2L470 260.0L630 261.7" fill="none" stroke="#57534e" stroke-width="2.5"/><circle cx="630" cy="261.7" r="6" fill="#57534e" stroke="#ffffff" stroke-width="2"/><text x="640" y="265.7" font-size="12" fill="#191919" text-anchor="start">90,000 orders a day</text><text x="70" y="320" font-size="12" fill="#666666" text-anchor="middle">1</text><text x="150" y="320" font-size="12" fill="#666666" text-anchor="middle">2</text><text x="230" y="320" font-size="12" fill="#666666" text-anchor="middle">3</text><text x="310" y="320" font-size="12" fill="#666666" text-anchor="middle">4</text><text x="470" y="320" font-size="12" fill="#666666" text-anchor="middle">6</text><text x="630" y="320" font-size="12" fill="#666666" text-anchor="middle">8</text><text x="350" y="342" font-size="12" fill="#666666" text-anchor="middle">Number of same-day sites in the catchment. Dot: cheapest.</text></svg><figcaption><b>Figure 6.</b> Simulated cost per order by number of sites <span class="tag">S</span></figcaption></figure>
+<ul>
+<li>Denser demand supports more sites. At 10,000 orders a day one site is cheapest; at 30,000, four; at 90,000, eight <span class="tag">S</span>.</li>
+<li>Cutting the range pays only where space is expensive and demand is not dense. A single site holding half of 4,000 items would need a second parcel for 26% of orders <span class="tag">S</span>.</li>
+<li>The model ignores vehicle routing, site capacity, inbound transport, demand correlation and stock-outs, so treat the direction as more useful than the numbers.</li>
+</ul>
+<h2>9. Business case</h2>
+<p><strong>Every figure in this section is simulated</strong> <span class="tag">S</span>. One catchment, 30,000 orders a day, 1.3 parcels per order, $4.00 delivery cost per parcel, over five years at a 10% discount rate. Benefits reach 10% in year 1 (the pilot), 70% in year 2 and 100% from year 3. The workbook lists all assumptions with low and high values.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Simulated, base case</th>
+<th>Placement</th>
+<th>Consolidation</th>
+<th>Ergonomics</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Full-year gross benefit</td>
+<td>$3.3m</td>
+<td>$0.5m</td>
+<td>$0.3m</td>
+</tr>
+<tr>
+<td>Annual running cost</td>
+<td>$1.4m</td>
+<td>$0.2m</td>
+<td>$0.5m</td>
+</tr>
+<tr>
+<td>One-off cost</td>
+<td>$2.5m</td>
+<td>$0.6m</td>
+<td>$1.2m</td>
+</tr>
+<tr>
+<td>Five-year value (NPV)</td>
+<td>+$1.2m</td>
+<td>about zero</td>
+<td>-$2.3m</td>
+</tr>
+</tbody>
+</table></div>
+<figure class="chart c08"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 182" width="720" height="182" font-family="Arial, Helvetica, sans-serif" role="img"><title>Range of simulated NPV for three initiatives</title><defs><marker id="a7" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#666666"/></marker></defs><rect x="0" y="0" width="720" height="182" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/><text x="8" y="18" font-size="12" fill="#666666" text-anchor="start">SIMULATED five-year NPV, USD million: 80% range and median</text><text x="712" y="18" font-size="12" fill="#666666" text-anchor="end">Chance of loss</text><text x="8" y="50" font-size="13" fill="#191919" text-anchor="start">Demand-based placement</text><rect x="331.9" y="40" width="270.0" height="12" rx="6" fill="#b45309" stroke="none" stroke-width="1.4"/><circle cx="448.6" cy="46" r="6" fill="#191919" stroke="#ffffff" stroke-width="2"/><text x="325.93333869153884" y="50" font-size="11" fill="#191919" text-anchor="end">-3.0</text><text x="607.9518601029813" y="50" font-size="11" fill="#191919" text-anchor="start">5.4</text><text x="712" y="50" font-size="12" fill="#191919" text-anchor="end">42%</text><text x="8" y="90" font-size="13" fill="#191919" text-anchor="start">Order consolidation</text><rect x="392.7" y="80" width="82.5" height="12" rx="6" fill="#a8a29e" stroke="none" stroke-width="1.4"/><circle cx="428.0" cy="86" r="6" fill="#191919" stroke="#ffffff" stroke-width="2"/><text x="386.7261002671679" y="90" font-size="11" fill="#191919" text-anchor="end">-1.1</text><text x="481.182720570265" y="90" font-size="11" fill="#191919" text-anchor="start">1.5</text><text x="712" y="90" font-size="12" fill="#191919" text-anchor="end">50%</text><text x="8" y="130" font-size="13" fill="#191919" text-anchor="start">Ergonomics and peak labour</text><rect x="327.9" y="120" width="44.7" height="12" rx="6" fill="#a8a29e" stroke="none" stroke-width="1.4"/><circle cx="350.5" cy="126" r="6" fill="#191919" stroke="#ffffff" stroke-width="2"/><text x="321.9214791013922" y="130" font-size="11" fill="#191919" text-anchor="end">-3.1</text><text x="378.63877862683944" y="130" font-size="11" fill="#191919" text-anchor="start">-1.7</text><text x="712" y="130" font-size="12" fill="#191919" text-anchor="end">over 99%</text><path d="M428.0 28V156" fill="none" stroke="#666666" stroke-width="1" stroke-dasharray="5 4"/><text x="428.0" y="172" font-size="11" fill="#666666" text-anchor="middle">zero</text></svg><figcaption><b>Figure 7.</b> Simulated 80% range of value when each input varies across its range <span class="tag">S</span></figcaption></figure>
+<figure class="chart c07"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 322" width="720" height="322" font-family="Arial, Helvetica, sans-serif" role="img"><title>Tornado chart of simulated NPV for demand-based placement</title><defs><marker id="a8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#666666"/></marker></defs><rect x="0" y="0" width="720" height="322" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/><rect x="16" y="8" width="12" height="12" rx="2" fill="#a8a29e" stroke="none" stroke-width="1.4"/><text x="34" y="19" font-size="12" fill="#191919" text-anchor="start">Input at low end</text><rect x="170" y="8" width="12" height="12" rx="2" fill="#b45309" stroke="none" stroke-width="1.4"/><text x="188" y="19" font-size="12" fill="#191919" text-anchor="start">Input at high end</text><text x="8" y="48" font-size="12" fill="#191919" text-anchor="start">Orders per day in the catchment</text><rect x="342.9" y="36" width="126.9" height="17" rx="2" fill="#a8a29e" stroke="none" stroke-width="1.4"/><text x="337.8514949345194" y="49" font-size="11" fill="#191919" text-anchor="end">-1.8</text><rect x="469.7" y="36" width="190.3" height="17" rx="2" fill="#b45309" stroke="none" stroke-width="1.4"/><text x="665.0" y="49" font-size="11" fill="#191919" text-anchor="start">+5.7</text><text x="8" y="78" font-size="12" fill="#191919" text-anchor="start">Parcels per order today</text><rect x="329.8" y="66" width="139.9" height="17" rx="2" fill="#a8a29e" stroke="none" stroke-width="1.4"/><text x="324.82950333580413" y="79" font-size="11" fill="#191919" text-anchor="end">-2.1</text><rect x="469.7" y="66" width="139.9" height="17" rx="2" fill="#b45309" stroke="none" stroke-width="1.4"/><text x="614.592290585619" y="79" font-size="11" fill="#191919" text-anchor="start">+4.5</text><text x="8" y="108" font-size="12" fill="#191919" text-anchor="start">Share of extra parcels removed</text><rect x="320.0" y="96" width="149.7" height="17" rx="2" fill="#a8a29e" stroke="none" stroke-width="1.4"/><text x="315.0" y="109" font-size="11" fill="#191919" text-anchor="end">-2.3</text><rect x="469.7" y="96" width="124.8" height="17" rx="2" fill="#b45309" stroke="none" stroke-width="1.4"/><text x="599.4699777613047" y="109" font-size="11" fill="#191919" text-anchor="start">+4.2</text><text x="8" y="138" font-size="12" fill="#191919" text-anchor="start">Saving in delivery cost from shorter distance</text><rect x="338.7" y="126" width="131.1" height="17" rx="2" fill="#a8a29e" stroke="none" stroke-width="1.4"/><text x="333.650852483321" y="139" font-size="11" fill="#191919" text-anchor="end">-1.9</text><rect x="469.7" y="126" width="131.1" height="17" rx="2" fill="#b45309" stroke="none" stroke-width="1.4"/><text x="605.7709414381023" y="139" font-size="11" fill="#191919" text-anchor="start">+4.3</text><text x="8" y="168" font-size="12" fill="#191919" text-anchor="start">Delivery cost per parcel</text><rect x="391.6" y="156" width="78.1" height="17" rx="2" fill="#a8a29e" stroke="none" stroke-width="1.4"/><text x="386.57894736842104" y="169" font-size="11" fill="#191919" text-anchor="end">-0.6</text><rect x="469.7" y="156" width="117.2" height="17" rx="2" fill="#b45309" stroke="none" stroke-width="1.4"/><text x="591.9088213491475" y="169" font-size="11" fill="#191919" text-anchor="start">+4.0</text><text x="8" y="198" font-size="12" fill="#191919" text-anchor="start">Extra stock held</text><rect x="469.7" y="186" width="48.0" height="17" rx="2" fill="#a8a29e" stroke="none" stroke-width="1.4"/><text x="522.7460726416664" y="199" font-size="11" fill="#191919" text-anchor="start">+2.3</text><rect x="373.6" y="186" width="96.1" height="17" rx="2" fill="#b45309" stroke="none" stroke-width="1.4"/><text x="368.6405455988021" y="199" font-size="11" fill="#191919" text-anchor="end">-1.1</text><text x="8" y="228" font-size="12" fill="#191919" text-anchor="start">Share of delivery cost saved when a parcel is avoided</text><rect x="409.2" y="216" width="60.5" height="17" rx="2" fill="#a8a29e" stroke="none" stroke-width="1.4"/><text x="404.2216456634544" y="229" font-size="11" fill="#191919" text-anchor="end">-0.2</text><rect x="469.7" y="216" width="60.5" height="17" rx="2" fill="#b45309" stroke="none" stroke-width="1.4"/><text x="535.200148257969" y="229" font-size="11" fill="#191919" text-anchor="start">+2.6</text><text x="8" y="258" font-size="12" fill="#191919" text-anchor="start">Annual running cost</text><rect x="469.7" y="246" width="48.0" height="17" rx="2" fill="#a8a29e" stroke="none" stroke-width="1.4"/><text x="522.7460726416664" y="259" font-size="11" fill="#191919" text-anchor="start">+2.3</text><rect x="405.7" y="246" width="64.0" height="17" rx="2" fill="#b45309" stroke="none" stroke-width="1.4"/><text x="400.66399605277195" y="259" font-size="11" fill="#191919" text-anchor="end">-0.3</text><path d="M469.7108969607117 28V274" fill="none" stroke="#191919" stroke-width="1.2"/><path d="M418.89316351133135 28V274" fill="none" stroke="#666666" stroke-width="1" stroke-dasharray="5 4"/><text x="473.7108969607117" y="290" font-size="11" fill="#191919" text-anchor="start">base 1.2</text><text x="414.89316351133135" y="290" font-size="11" fill="#666666" text-anchor="end">zero</text><text x="8" y="312" font-size="12" fill="#666666" text-anchor="start">SIMULATED five-year NPV of placement (O1), USD million. Each input moved alone.</text></svg><figcaption><b>Figure 8.</b> What moves the placement result <span class="tag">S</span></figcaption></figure>
+<p><strong>Reading the case</strong> <span class="tag">A</span></p>
+<ul>
+<li>Placement breaks even if it removes 16% of extra parcels, against a base assumption of 20%.</li>
+<li>Adding consolidation after placement reduces value by $0.5m. It adds value only with an incentive below $0.09 an order.</li>
+<li>Ergonomics still loses money if every modelled injury is prevented. The model does not price harm to people, legal risk or reputation.</li>
+<li>A slower start matters a great deal. Faster scaling would raise the placement value; a delayed pilot would lower it.</li>
+</ul>
+<h2>10. Implementation roadmap</h2>
+<figure class="chart c09"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 298" width="720" height="298" font-family="Arial, Helvetica, sans-serif" role="img"><title>36-month roadmap with three gates</title><defs><marker id="a9" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#666666"/></marker></defs><rect x="0" y="0" width="720" height="298" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/><rect x="231" y="8" width="37" height="26" rx="3" fill="#191919" stroke="none" stroke-width="1.4"/><text x="249.5" y="26" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700">0</text><rect x="270" y="8" width="76" height="26" rx="3" fill="#191919" stroke="none" stroke-width="1.4"/><text x="308.0" y="26" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700">Pilot</text><rect x="348" y="8" width="115" height="26" rx="3" fill="#191919" stroke="none" stroke-width="1.4"/><text x="405.5" y="26" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700">Scale</text><rect x="465" y="8" width="232" height="26" rx="3" fill="#191919" stroke="none" stroke-width="1.4"/><text x="581.0" y="26" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700">Extend</text><text x="8" y="63" font-size="13" fill="#191919" text-anchor="start">Data baseline</text><rect x="230" y="51" width="39" height="17" rx="3" fill="#a8a29e" stroke="none" stroke-width="1.4"/><text x="8" y="95" font-size="13" fill="#191919" text-anchor="start">Demand-based placement</text><rect x="269" y="83" width="429" height="17" rx="3" fill="#b45309" stroke="none" stroke-width="1.4"/><text x="8" y="127" font-size="13" fill="#191919" text-anchor="start">Consolidation test</text><rect x="282" y="115" width="78" height="17" rx="3" fill="#a8a29e" stroke="none" stroke-width="1.4"/><text x="8" y="159" font-size="13" fill="#191919" text-anchor="start">Ergonomics and peak plan</text><rect x="269" y="147" width="195" height="17" rx="3" fill="#a8a29e" stroke="none" stroke-width="1.4"/><text x="8" y="191" font-size="13" fill="#191919" text-anchor="start">Disruption playbooks</text><rect x="243" y="179" width="91" height="17" rx="3" fill="#a8a29e" stroke="none" stroke-width="1.4"/><text x="8" y="223" font-size="13" fill="#191919" text-anchor="start">Automation and returns review</text><rect x="464" y="211" width="78" height="17" rx="3" fill="#a8a29e" stroke="none" stroke-width="1.4"/><path d="M269 36V240" fill="none" stroke="#191919" stroke-width="1" stroke-dasharray="5 4"/><path d="M269 240l7 7-7 7-7-7z" fill="#b45309"/><text x="269" y="269" font-size="12" fill="#191919" text-anchor="middle">Gate 1</text><path d="M347 36V240" fill="none" stroke="#191919" stroke-width="1" stroke-dasharray="5 4"/><path d="M347 240l7 7-7 7-7-7z" fill="#b45309"/><text x="347" y="269" font-size="12" fill="#191919" text-anchor="middle">Gate 2</text><path d="M464 36V240" fill="none" stroke="#191919" stroke-width="1" stroke-dasharray="5 4"/><path d="M464 240l7 7-7 7-7-7z" fill="#b45309"/><text x="464" y="269" font-size="12" fill="#191919" text-anchor="middle">Gate 3</text><text x="230" y="288" font-size="11" fill="#666666" text-anchor="middle">0</text><text x="308" y="288" font-size="11" fill="#666666" text-anchor="middle">6</text><text x="386" y="288" font-size="11" fill="#666666" text-anchor="middle">12</text><text x="464" y="288" font-size="11" fill="#666666" text-anchor="middle">18</text><text x="542" y="288" font-size="11" fill="#666666" text-anchor="middle">24</text><text x="620" y="288" font-size="11" fill="#666666" text-anchor="middle">30</text><text x="698" y="288" font-size="11" fill="#666666" text-anchor="middle">36</text><text x="8" y="288" font-size="11" fill="#666666" text-anchor="start">Month</text></svg><figcaption><b>Figure 9.</b> Thirty-six months in four phases, with three gates <span class="tag">R</span></figcaption></figure>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Phase</th>
+<th>Work <span class="tag">R</span></th>
+<th>Gate to pass</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>0. Baseline</strong>, months 0 to 3</td>
+<td>Measure parcels per order, home-area fill, forecast error, injury and turnover rates</td>
+<td>Data can be trusted and enough orders are split to be worth fixing</td>
+</tr>
+<tr>
+<td><strong>1. Pilot</strong>, months 3 to 9</td>
+<td>Placement pilot in one category and catchment with a holdout; consolidation A/B test; ergonomics at one site</td>
+<td>At least 16% of extra parcels removed (break-even) with no fall in availability</td>
+</tr>
+<tr>
+<td><strong>2. Scale</strong>, months 9 to 18</td>
+<td>Placement rules across the catchment; staffing and stock plan before peak; keep consolidation only if it pays</td>
+<td>Run-rate benefit covers running cost after one peak season</td>
+</tr>
+<tr>
+<td><strong>3. Extend</strong>, months 18 to 36</td>
+<td>Next catchments; reassess automation and returns with new evidence</td>
+<td>Each new catchment passes the same pilot test</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Peak rule.</strong> Freeze process changes before November and compare pilot and holdout areas outside the peak.</p>
+<h2>11. Responsibilities</h2>
+<p>R does the work, A is accountable, C is consulted, I is informed <span class="tag">R</span>.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Activity</th>
+<th>Network planning</th>
+<th>Fulfilment operations</th>
+<th>Transport and last mile</th>
+<th>Customer and checkout</th>
+<th>Health and safety, HR</th>
+<th>Finance</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Baseline and data</td>
+<td>A</td>
+<td>R</td>
+<td>R</td>
+<td>C</td>
+<td>R</td>
+<td>C</td>
+</tr>
+<tr>
+<td>Placement pilot and rollout</td>
+<td>A</td>
+<td>R</td>
+<td>C</td>
+<td>I</td>
+<td>C</td>
+<td>C</td>
+</tr>
+<tr>
+<td>Consolidation test</td>
+<td>C</td>
+<td>I</td>
+<td>C</td>
+<td>A</td>
+<td>I</td>
+<td>R</td>
+</tr>
+<tr>
+<td>Ergonomics and peak plan</td>
+<td>C</td>
+<td>R</td>
+<td>C</td>
+<td>I</td>
+<td>A</td>
+<td>C</td>
+</tr>
+<tr>
+<td>Disruption playbooks</td>
+<td>R</td>
+<td>A</td>
+<td>R</td>
+<td>C</td>
+<td>C</td>
+<td>I</td>
+</tr>
+<tr>
+<td>Gate decisions and benefit tracking</td>
+<td>R</td>
+<td>R</td>
+<td>C</td>
+<td>C</td>
+<td>C</td>
+<td>A</td>
+</tr>
+</tbody>
+</table></div>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Stakeholder</th>
+<th>What they need from the programme <span class="tag">A</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Customers</td>
+<td>The fast option stays; promises are kept</td>
+</tr>
+<tr>
+<td>Site staff and drivers</td>
+<td>Safe work rates, a say in design, stable shifts</td>
+</tr>
+<tr>
+<td>Sellers</td>
+<td>Clear inbound rules and fair notice of changes</td>
+</tr>
+<tr>
+<td>Delivery partners and carriers</td>
+<td>Forecast volumes and workable routes</td>
+</tr>
+<tr>
+<td>Regulators and communities</td>
+<td>Honest safety, labour and emissions reporting</td>
+</tr>
+<tr>
+<td>Investors</td>
+<td>Benefits shown against a holdout, not claimed</td>
+</tr>
+</tbody>
+</table></div>
+<h2>12. KPI framework</h2>
+<p>No value is shown because none has been measured. Each target is relative to a baseline or a holdout area <span class="tag">R</span>.</p>
+<figure class="chart c10"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 532" width="720" height="532" font-family="Arial, Helvetica, sans-serif" role="img"><title>Operations scorecard: twelve measures in four groups, with targets; no values measured yet</title><defs><marker id="a10" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#666666"/></marker></defs><rect x="0" y="0" width="720" height="532" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/><rect x="8" y="8" width="348" height="30" rx="4" fill="#191919" stroke="none" stroke-width="1.4"/><text x="20" y="28" font-size="14" fill="#ffffff" text-anchor="start" font-weight="700">Cost</text><rect x="8" y="46" width="348" height="66" rx="4" fill="#f7f6f3" stroke="none" stroke-width="1.4"/><text x="20" y="66" font-size="13" fill="#191919" text-anchor="start" font-weight="700">Parcels per order</text><text x="20" y="84" font-size="11" fill="#666666" text-anchor="start">Lead · Weekly</text><text x="20" y="101" font-size="11" fill="#b45309" text-anchor="start">Target: Remove 20% of extra parcels; stop below 16%</text><rect x="8" y="118" width="348" height="66" rx="4" fill="#f7f6f3" stroke="none" stroke-width="1.4"/><text x="20" y="138" font-size="13" fill="#191919" text-anchor="start" font-weight="700">Cost per delivered unit</text><text x="20" y="156" font-size="11" fill="#666666" text-anchor="start">Lag · Monthly</text><text x="20" y="173" font-size="11" fill="#b45309" text-anchor="start">Target: Below holdout area</text><rect x="8" y="190" width="348" height="66" rx="4" fill="#f7f6f3" stroke="none" stroke-width="1.4"/><text x="20" y="210" font-size="13" fill="#191919" text-anchor="start" font-weight="700">Days of inventory</text><text x="20" y="228" font-size="11" fill="#666666" text-anchor="start">Lag · Monthly</text><text x="20" y="245" font-size="11" fill="#b45309" text-anchor="start">Target: Within the pilot's stock budget</text><rect x="364" y="8" width="348" height="30" rx="4" fill="#191919" stroke="none" stroke-width="1.4"/><text x="376" y="28" font-size="14" fill="#ffffff" text-anchor="start" font-weight="700">Customer</text><rect x="364" y="46" width="348" height="66" rx="4" fill="#f7f6f3" stroke="none" stroke-width="1.4"/><text x="376" y="66" font-size="13" fill="#191919" text-anchor="start" font-weight="700">Promise hit rate</text><text x="376" y="84" font-size="11" fill="#666666" text-anchor="start">Lag · Daily</text><text x="376" y="101" font-size="11" fill="#b45309" text-anchor="start">Target: No worse than baseline</text><rect x="364" y="118" width="348" height="66" rx="4" fill="#f7f6f3" stroke="none" stroke-width="1.4"/><text x="376" y="138" font-size="13" fill="#191919" text-anchor="start" font-weight="700">Click-to-door time (median, 90th)</text><text x="376" y="156" font-size="11" fill="#666666" text-anchor="start">Lag · Weekly</text><text x="376" y="173" font-size="11" fill="#b45309" text-anchor="start">Target: No worse than holdout</text><rect x="364" y="190" width="348" height="66" rx="4" fill="#f7f6f3" stroke="none" stroke-width="1.4"/><text x="376" y="210" font-size="13" fill="#191919" text-anchor="start" font-weight="700">Consolidation take-up and conversion</text><text x="376" y="228" font-size="11" fill="#666666" text-anchor="start">Lead · Weekly</text><text x="376" y="245" font-size="11" fill="#b45309" text-anchor="start">Target: Take-up 15%; conversion unchanged</text><rect x="8" y="270" width="348" height="30" rx="4" fill="#191919" stroke="none" stroke-width="1.4"/><text x="20" y="290" font-size="14" fill="#ffffff" text-anchor="start" font-weight="700">Resilience</text><rect x="8" y="308" width="348" height="66" rx="4" fill="#f7f6f3" stroke="none" stroke-width="1.4"/><text x="20" y="328" font-size="13" fill="#191919" text-anchor="start" font-weight="700">In-stock rate at local site</text><text x="20" y="346" font-size="11" fill="#666666" text-anchor="start">Lead · Daily</text><text x="20" y="363" font-size="11" fill="#b45309" text-anchor="start">Target: No fall during pilot</text><rect x="8" y="380" width="348" height="66" rx="4" fill="#f7f6f3" stroke="none" stroke-width="1.4"/><text x="20" y="400" font-size="13" fill="#191919" text-anchor="start" font-weight="700">Forecast error</text><text x="20" y="418" font-size="11" fill="#666666" text-anchor="start">Lead · Weekly</text><text x="20" y="435" font-size="11" fill="#b45309" text-anchor="start">Target: Improve on baseline</text><rect x="8" y="452" width="348" height="66" rx="4" fill="#f7f6f3" stroke="none" stroke-width="1.4"/><text x="20" y="472" font-size="13" fill="#191919" text-anchor="start" font-weight="700">Time to recover</text><text x="20" y="490" font-size="11" fill="#666666" text-anchor="start">Lag · Per event</text><text x="20" y="507" font-size="11" fill="#b45309" text-anchor="start">Target: Set after first two events</text><rect x="364" y="270" width="348" height="30" rx="4" fill="#191919" stroke="none" stroke-width="1.4"/><text x="376" y="290" font-size="14" fill="#ffffff" text-anchor="start" font-weight="700">People and planet</text><rect x="364" y="308" width="348" height="66" rx="4" fill="#f7f6f3" stroke="none" stroke-width="1.4"/><text x="376" y="328" font-size="13" fill="#191919" text-anchor="start" font-weight="700">Recordable injury rate</text><text x="376" y="346" font-size="11" fill="#666666" text-anchor="start">Lag · Monthly</text><text x="376" y="363" font-size="11" fill="#b45309" text-anchor="start">Target: Falling; never traded for throughput</text><rect x="364" y="380" width="348" height="66" rx="4" fill="#f7f6f3" stroke="none" stroke-width="1.4"/><text x="376" y="400" font-size="13" fill="#191919" text-anchor="start" font-weight="700">Staff turnover</text><text x="376" y="418" font-size="11" fill="#666666" text-anchor="start">Lag · Monthly</text><text x="376" y="435" font-size="11" fill="#b45309" text-anchor="start">Target: 5 points below baseline</text><rect x="364" y="452" width="348" height="66" rx="4" fill="#f7f6f3" stroke="none" stroke-width="1.4"/><text x="376" y="472" font-size="13" fill="#191919" text-anchor="start" font-weight="700">Emissions per delivered parcel</text><text x="376" y="490" font-size="11" fill="#666666" text-anchor="start">Lag · Quarterly</text><text x="376" y="507" font-size="11" fill="#b45309" text-anchor="start">Target: Falling in total, not only per parcel</text></svg><figcaption><b>Figure 10.</b> Operations scorecard: twelve measures in four groups <span class="tag">R</span></figcaption></figure>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>KPI</th>
+<th>Definition</th>
+<th>Owner</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Parcels per order</td>
+<td>Parcels shipped / orders</td>
+<td>Network planning</td>
+</tr>
+<tr>
+<td>Cost per delivered unit</td>
+<td>Fulfilment and delivery cost / units delivered</td>
+<td>Finance</td>
+</tr>
+<tr>
+<td>Days of inventory</td>
+<td>Average stock / daily cost of goods</td>
+<td>Network planning</td>
+</tr>
+<tr>
+<td>Promise hit rate</td>
+<td>Orders delivered by promised time / orders</td>
+<td>Transport and last mile</td>
+</tr>
+<tr>
+<td>Click-to-door time, median and 90th percentile</td>
+<td>Hours from order to delivery</td>
+<td>Fulfilment operations</td>
+</tr>
+<tr>
+<td>Consolidation take-up and conversion</td>
+<td>Share choosing it; checkout completion</td>
+<td>Customer and checkout</td>
+</tr>
+<tr>
+<td>In-stock rate at local site</td>
+<td>Items available locally / items demanded</td>
+<td>Network planning</td>
+</tr>
+<tr>
+<td>Forecast error</td>
+<td>Weighted absolute error by item and area</td>
+<td>Network planning</td>
+</tr>
+<tr>
+<td>Time to recover</td>
+<td>Hours from disruption to normal promise</td>
+<td>Fulfilment operations</td>
+</tr>
+<tr>
+<td>Recordable injury rate</td>
+<td>Cases per 100 full-time staff</td>
+<td>Health and safety, HR</td>
+</tr>
+<tr>
+<td>Staff turnover</td>
+<td>Leavers / average headcount</td>
+<td>Health and safety, HR</td>
+</tr>
+<tr>
+<td>Emissions per delivered parcel</td>
+<td>Transport CO2e / parcels</td>
+<td>Transport and last mile</td>
+</tr>
+</tbody>
+</table></div>
+<h2>13. Risks and mitigation</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Risk</th>
+<th>Score</th>
+<th>Mitigation</th>
+<th>Trigger to act</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Throughput pressure raises injuries</td>
+<td>15</td>
+<td>Injury rate is a gate condition</td>
+<td>Injury rate rises in pilot site</td>
+</tr>
+<tr>
+<td>Forecast error moves stock the wrong way</td>
+<td>12</td>
+<td>Pilot one category; weekly review</td>
+<td>In-stock rate falls two weeks running</td>
+</tr>
+<tr>
+<td>Peak season swamps the pilot</td>
+<td>12</td>
+<td>Freeze changes before peak; compare with holdout</td>
+<td>Pilot window overlaps November or December</td>
+</tr>
+<tr>
+<td>Benefits cannot be attributed</td>
+<td>12</td>
+<td>Holdout areas agreed before launch</td>
+<td>No difference measurable at gate</td>
+</tr>
+<tr>
+<td>Extra stock ties up cash and space</td>
+<td>9</td>
+<td>Stock budget fixed before the pilot</td>
+<td>Days of inventory above budget</td>
+</tr>
+<tr>
+<td>Customers reject slower options</td>
+<td>9</td>
+<td>A/B test; keep the fast option visible</td>
+<td>Checkout conversion falls</td>
+</tr>
+<tr>
+<td>Staff or delivery partners resist change</td>
+<td>9</td>
+<td>Involve them in design; publish the measures</td>
+<td>Turnover or grievances rise</td>
+</tr>
+<tr>
+<td>Delivery employment ruling changes cost</td>
+<td>8</td>
+<td>Scenario the cost; monitor the case</td>
+<td>Ruling against Amazon in the Region 13 case</td>
+</tr>
+</tbody>
+</table></div>
+<p>Score is likelihood times impact, each from 1 to 5, in my judgement.</p>
+<h2>Limitations and sources</h2>
+<ul>
+<li>No internal Amazon data. Parcels per order, unit volumes by tier, cost per parcel and returns by category are unknown.</li>
+<li>Scores, simulation parameters and business-case inputs are my assumptions.</li>
+<li>The Senate report and a research paper on regionalisation could not be read. The paper's figures are not used.</li>
+<li>Two studies linking faster delivery to returns were read as abstracts, and neither concerns Amazon.</li>
+<li>Process detail rests partly on one company account of one Texas site from 2023.</li>
+<li>The network model is deliberately simple and has not been validated against real operations.</li>
+</ul>
+<p><strong>What would change the recommendation:</strong> internal data showing few split orders; a pilot below break-even; automation delivering its claimed cost gains at scale; or evidence that speed drives returns in Amazon's own categories.</p>
+<div class="refs">
+<ol>
+<li><a target="_blank" rel="noopener" href="https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm">Form 10-K for FY2025</a>, Amazon, 2026-02</li>
+<li><a target="_blank" rel="noopener" href="https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm">Third quarter 2026 results release (Exhibit 99.1)</a>, Amazon, 2026-10-29</li>
+<li><a target="_blank" rel="noopener" href="https://www.fool.com/earnings/call-transcripts/2026/10/30/amazon-amzn-q3-2026-earnings-call-transcript/">Q3 2026 earnings call transcript</a>, Motley Fool, 2026-10-30</li>
+<li><a target="_blank" rel="noopener" href="https://www.aboutamazon.com/news/company-news/amazon-ceo-andy-jassy-2023-letter-to-shareholders">2023 letter to shareholders</a>, Amazon, 2024-04</li>
+<li><a target="_blank" rel="noopener" href="https://www.aboutamazon.com/news/company-news/amazon-ceo-andy-jassy-2025-letter-to-shareholders">2025 letter to shareholders</a>, Amazon, 2026-04-09</li>
+<li><a target="_blank" rel="noopener" href="https://sustainability.aboutamazon.com/2025-amazon-sustainability-report.pdf">2025 Amazon Sustainability Report</a>, Amazon, 2026</li>
+<li><a target="_blank" rel="noopener" href="https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/wmt-20260131.htm">Form 10-K for FY2026 (year to 31 January 2026)</a>, Walmart, 2026-03-13</li>
+<li><a target="_blank" rel="noopener" href="https://www.sec.gov/Archives/edgar/data/1549802/000119312526157870/d53690d20f.htm">Form 20-F for FY2025</a>, JD.com, 2026</li>
+<li><a target="_blank" rel="noopener" href="https://www.sec.gov/Archives/edgar/data/0001577552/000110465926060224/tm2614494d1_ex99-1.htm">March quarter and FY2026 results announcement</a>, Alibaba, 2026-05</li>
+<li><a target="_blank" rel="noopener" href="https://theacsi.com/wp-content/uploads/2026/01/26jan_Retail-Shipping-Study-Final.pdf">ACSI Retail and Consumer Shipping Study 2026</a>, American Customer Satisfaction Index, 2026-01-27</li>
+<li><a target="_blank" rel="noopener" href="https://www.nrf.com/research/2025-retail-returns-landscape">2025 Retail Returns Landscape</a>, National Retail Federation and Happy Returns, 2025-10-15</li>
+<li><a target="_blank" rel="noopener" href="https://www.supplychaindive.com/news/amazon-fba-2026-fuel-surcharge-increase/816462/">Amazon to apply 3.5% fuel and logistics surcharge</a>, Supply Chain Dive, 2026-04</li>
+<li><a target="_blank" rel="noopener" href="https://www.npr.org/2024/12/16/nx-s1-5230240/amazon-injury-warehouse-senate-investigation">Senate probe of Amazon warehouse injuries (news report; not read, search summary only)</a>, NPR, 2024-12-16</li>
+<li><a target="_blank" rel="noopener" href="https://ideas.repec.org/a/eee/jouret/v100y2024i3p475-485.html">Masuch et al., 'The faster, the better?', Journal of Retailing 100(3)</a>, Elsevier, 2024</li>
+<li><a target="_blank" rel="noopener" href="https://ideas.repec.org/a/inm/ormsom/v26y2024i1p233-251.html">Cui et al., 'Sooner or Later?', M&amp;SOM 26(1)</a>, INFORMS, 2024</li>
+<li><a target="_blank" rel="noopener" href="https://www.retaildive.com/news/amazon-expands-rapid-thirty-minute-delivery-hundreds-markets/877359/">Amazon Now expands to more than 300 US cities and towns</a>, Retail Dive, 2026-12</li>
+<li><a target="_blank" rel="noopener" href="https://www.aboutamazon.com/news/operations/amazon-fulfillment-center-photo-tour">Fulfilment centre photo tour (one Texas site)</a>, Amazon, 2023-04-26</li>
+<li><a target="_blank" rel="noopener" href="https://www.aboutamazon.com/news/retail/what-happens-to-amazon-returns">What happens to Amazon returns</a>, Amazon, 2026-02-20</li>
+<li><a target="_blank" rel="noopener" href="https://www.aboutamazon.com/news/operations/amazon-fulfillment-center-robotics-ai">Next generation of fulfilment centres (Shreveport)</a>, Amazon, 2024-10-09</li>
+<li><a target="_blank" rel="noopener" href="https://teamster.org/2026/12/nlrb-amazon-is-employer-of-dsp-drivers-must-bargain-with-teamsters-union/">NLRB complaint on delivery drivers at Skokie (union release)</a>, International Brotherhood of Teamsters, 2026-12-21</li>
+<li><a target="_blank" rel="noopener" href="https://www.freightwaves.com/news/amazon-scores-big-win-at-nlrb-over-whether-its-a-joint-employer-with-dsps">Amazon and NLRB joint-employer settlement</a>, FreightWaves, 2026-06-03</li>
+</ol>
+</div></main></body></html>

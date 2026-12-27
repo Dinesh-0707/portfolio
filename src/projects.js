@@ -286,4 +286,37 @@ export const STRATEGY = [
       caption: 'Entry-mode slide from the executive deck.',
     },
   },
+  {
+    id: 'amazon-operations-strategy',
+    eyebrow: 'Strategy case study',
+    stackLabel: 'Methods and tools',
+    title: 'Amazon: Retail Operations and Supply Chain Strategy',
+    summary: 'An operations report, executive deck and simulated business case on how Amazon can keep delivering faster without losing control of cost to serve.',
+    about: 'How can Amazon keep scaling same-day and 30-minute delivery without giving back the cost-to-serve gains from regionalising its network? An independent operations consulting analysis from public sources, with Walmart, JD.com and Alibaba as context. Every claim is labelled as company fact, independent evidence, my analysis, my recommendation or a simulated figure. It was not commissioned by Amazon, and it uses no internal Amazon data.',
+    kpis: [
+      { value: '16%', label: 'of extra parcels a placement pilot must remove to break even (simulated)' },
+      { value: '42%', label: 'of simulations in which the placement case still loses money' },
+      { value: '3', label: 'gates the roadmap must pass, starting with a baseline' },
+    ],
+    points: [
+      'Mapped one everyday-essentials order from inbound stock to return, marking which steps Amazon documents and which are my reconstruction.',
+      'Scored 14 failure modes and tested the ranking by changing the scores. Stock placed in the wrong region or tier came first; only the top two held up.',
+      'Compared eight options and built a seeded network simulation showing that denser demand supports more same-day sites.',
+      'Built a business case for a hypothetical metro catchment, not for Amazon: placement is worth about $1.2m over five years on base assumptions and is far from certain.',
+      'Recommended piloting better stock placement before adding sites, with a stop rule, a three-year roadmap, 12 KPIs, a risk register and four disruption scenarios.',
+    ],
+    stack: ['Operations strategy', 'Process mapping', 'Failure-mode analysis', 'Simulation', 'Business case', 'Competitive benchmarking', 'Python', 'Excel (openpyxl)', 'PowerPoint'],
+    links: [
+      { label: 'Read the report', href: 'amazon-operations-strategy/', primary: true },
+      { label: 'Report (PDF)', href: 'amazon-operations-strategy/Amazon_Operations_Strategy_Report.pdf' },
+      { label: 'Executive deck (PowerPoint)', href: 'amazon-operations-strategy/Amazon_Operations_Executive_Deck.pptx' },
+      { label: 'Evidence workbook (Excel)', href: 'amazon-operations-strategy/Amazon_Operations_Evidence.xlsx' },
+      { label: 'Code', href: 'https://github.com/Dinesh-0707/amazon-operations-strategy' },
+    ],
+    image: {
+      src: 'assets/img/amazon-options.png', width: 1280, height: 720,
+      alt: 'Table titled "Of eight options, placement and consolidation lead, narrowly". Eight options are scored on six criteria. Demand-based placement across tiers scores 3.60 and order consolidation 3.15; the other six score between 2.70 and 2.85.',
+      caption: 'Options evaluation from the project.',
+    },
+  },
 ];
