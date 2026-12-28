@@ -319,4 +319,38 @@ export const STRATEGY = [
       caption: 'Options evaluation from the project.',
     },
   },
+  {
+    id: 'barclays-ai-risk-strategy',
+    eyebrow: 'Strategy case study',
+    stackLabel: 'Methods and tools',
+    title: 'Barclays: Financial Services, Credit Risk and AI Strategy',
+    summary: 'A strategy report, executive deck and evidence workbook on how Barclays can use AI to cut cost without weakening credit decisions, customer outcomes or model control.',
+    about: 'How can Barclays use AI and digital transformation to strengthen customer experience, credit risk management and efficiency while keeping lending responsible, compliant and trusted? An independent consulting analysis from public sources, benchmarked against Lloyds, NatWest and HSBC. Claims are labelled as company fact, external evidence, my analysis, my recommendation or an illustration. It was not commissioned by Barclays, uses no internal Barclays data or models, and is not investment advice.',
+    kpis: [
+      { value: '57.1%', label: 'Barclays cost:income, nine months to September 2026, against 46.4% to 49.3% at Lloyds, NatWest and HSBC' },
+      { value: '55.1%', label: '2028 ratio if income grows 3% a year instead of 5%, with GBP 2bn of savings (illustrative)' },
+      { value: '3', label: 'gates the plan must pass before AI goes further into lending' },
+    ],
+    points: [
+      'Found that the investment bank does not explain the cost gap: removing it only moves the group ratio from 57.1% to 56.6%.',
+      'Assessed credit risk from published disclosures, including a simple stress test of card and current account lending. It is an illustration, not a Barclays model.',
+      'Scored eight AI uses. Customer service and document processing lead; automated lending decisions come last.',
+      'Compared four strategic options. The result was not clear-cut, so I recommended efficiency first and credit support only as each gate is passed.',
+      'Set out an AI governance framework that separates legal requirements from good practice, with a two-year roadmap and 12 KPIs with triggers.',
+    ],
+    stack: ['Banking strategy', 'Credit risk', 'AI governance', 'PESTLE', "Porter's Five Forces", 'Competitive benchmarking', 'Scenario analysis', 'Python', 'Excel (openpyxl)', 'PowerPoint'],
+    links: [
+      { label: 'Read the report', href: 'barclays-ai-risk-strategy/', primary: true },
+      { label: 'Report (PDF)', href: 'barclays-ai-risk-strategy/Barclays_Strategy_Report.pdf' },
+      { label: 'Executive deck (PDF)', href: 'barclays-ai-risk-strategy/Barclays_Strategy_Executive_Deck.pdf' },
+      { label: 'Executive deck (PowerPoint)', href: 'barclays-ai-risk-strategy/Barclays_Strategy_Executive_Deck.pptx' },
+      { label: 'Evidence workbook (Excel)', href: 'barclays-ai-risk-strategy/Barclays_Strategy_Evidence.xlsx' },
+      { label: 'Related: Lending Decision Lab (not Barclays data)', href: 'https://dinesh-0707.github.io/credit-risk-platform/' },
+    ],
+    image: {
+      src: 'assets/img/barclays-options.png', width: 1280, height: 720,
+      alt: 'Slide titled "Commit to efficiency; add credit support only as gates are passed". Four options are scored under four weightings. Efficiency first and controlled credit and customer intelligence are close; efficiency first ranks first in 84% of random weightings.',
+      caption: 'Options slide from the executive deck.',
+    },
+  },
 ];
