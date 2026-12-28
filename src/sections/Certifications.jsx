@@ -3,6 +3,11 @@ import { Reveal } from '../motion.jsx';
 // Add a certification here: its title, who issued it and a link to the certificate.
 const CERTS = [
   {
+    title: 'Postgraduate Mentor, 2024 to 2025',
+    issuer: 'Aston University Postgraduate Mentoring Scheme',
+    href: 'assets/certs/aston-postgraduate-mentoring-2024-2025.pdf',
+  },
+  {
     title: 'Complete MLOps Bootcamp With 10+ End To End ML Projects',
     issuer: 'Udemy',
     href: 'https://ude.my/UC-455d0444-10c6-40ad-af8e-c19b3182cf62',
