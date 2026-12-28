@@ -3,6 +3,11 @@ import { Reveal } from '../motion.jsx';
 // Add a certification here: its title, who issued it and a link to the certificate.
 const CERTS = [
   {
+    title: 'Birmingham Legacy, November 2026',
+    issuer: 'Common Purpose',
+    href: 'assets/certs/common-purpose-birmingham-legacy-2026.jpg',
+  },
+  {
     title: 'Postgraduate Mentor, 2024 to 2025',
     issuer: 'Aston University Postgraduate Mentoring Scheme',
     href: 'assets/certs/aston-postgraduate-mentoring-2024-2025.pdf',
